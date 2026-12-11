@@ -1,0 +1,2198 @@
+10	해 (년)	year	年	年	(年)
+10	달 (월)	month	月	月	(月)
+10	주	week	星期(周)	週	週
+10	일	day	日	日	日
+10	주말	weekend	周末	週末	週末
+10	주중	during the week	本周内	週の半ば	週中
+10	평일	weekday	平日	平日	平日
+10	요일	days of the week	星期(周)	曜日	曜日
+10	일요일	Sunday	星期日	日曜日	日曜日
+10	월요일	Monday	星期一	月曜日	月曜日
+10	화요일	Tuesday	星期二	火曜日	火曜日
+10	수요일	Wednesday	星期三	水曜日	水曜日
+10	목요일	Thursday	星期四	木曜日	木曜日
+10	금요일	Friday	星期五	金曜日	金曜日
+10	토요일	Saturday	星期六	土曜日	土曜日
+11	계절	seasons	季节	季節	季節
+11	봄	spring	春天	春	
+11	여름	summer	夏天	夏	
+11	가을	fall	秋天	秋	
+11	겨울	winter	冬天	冬	
+11	1월	January	一月	1月	一月
+11	2월	February	二月	2月	二月
+11	3월	March	三月	3月	三月
+11	4월	April	四月	4月	四月
+11	5월	May	五月	5月	五月
+11	6월	June	六月	6月	六月
+11	7월	July	七月	7月	七月
+11	8월	August	八月	8月	八月
+11	9월	September	九月	9月	九月
+11	10월	October	十月	10月	十月
+11	11월	November	十一月	11月	十一月
+11	12월	December	十二月	12月	十二月
+11	그제 (그저께)	the day before yesterday	前天	おととい	
+11	어제	yesterday	昨天	昨日	
+11	오늘	today	今天	今日	
+11	내일	tomorrow	明天	明日	來日
+11	모레	the day after tomorrow	后天	あさって	
+11	글피	two days after tomorrow	大后天	しあさって	
+11	지난주	last week	上星期	先週	지난週
+11	이번 주 (금주)	this week	这星期	今週	이番 週
+11	다음 주 (내주)	next week	下星期	来週	다음 週
+11	지난달	last month	上个月	先月	
+11	이번 달	this month	这个月	今月	이番 달
+11	다음 달	next month	下个月	来月	
+12	해 (태양)	sun	太阳	太陽	(太陽)
+12	구름	cloud	云彩	雲	
+12	안개	fog, mist	雾	霧	
+12	비	rain	雨	雨	
+12	홍수	flood	洪水	洪水	洪水
+12	폭풍	storm	暴风	嵐	暴風
+12	번개	lightning	闪电	稲妻	
+12	눈	snow	雪	雪	
+12	고드름	icicle	冰柱	つらら	
+12	맑다	to be clear	晴天	晴れている	
+12	흐리다	to be cloudy	阴天	曇っている	
+12	덥다	to be hot	酷热	暑い	
+13	작다	to be small	小	小さい	
+13	크다	to be large	大	大きい	
+13	빠르다	to be fast	快	早い	
+13	느리다	to be slow	慢	遅い	
+13	딱딱하다	to be hard	硬	固い	
+13	부드럽다	to be soft	软	柔らかい	
+13	두껍다	to be thick	厚	厚い	
+13	얇다	to be thin	薄	薄い	
+13	가득하다	to be full	满	いっぱいだ	
+13	비다	to be empty	空	空く	
+13	무겁다	to be heavy	重	重い	
+13	가볍다	to be light	轻	軽い	
+13	착하다	to be good	善良	良い	
+13	나쁘다	to be bad	邪恶	悪い	
+13	비싸다	to be expensive	昂贵	高い	
+13	싸다	to be inexpensive	低廉的	安い	
+13	쉽다	to be easy	容易	易しい	
+13	어렵다	to be difficult	难	難しい	
+14	주황색	orange	朱黄色	オレンジ色	朱黃色
+14	초록색	green	绿色	緑色	草綠色
+14	갈색	brown	棕色(褐色)	茶色	褐色
+14	연두색	yellow green	淡绿色	黄緑	軟豆色
+14	흰색 (하얀색)	white	白色	白	흰色
+14	하늘색	azure	天蓝色	水色	하늘色
+14	검은색	black	黑色	黒	검은色
+14	회색	gray	灰色	灰色	灰色
+14	보라색	purple	紫色	紫色	보라色
+14	빨간색	red	红色	赤	빨간色
+14	노란색	yellow	黄色	黄色	노란色
+14	파란색	blue	蓝色	青	파란色
+14	분홍색	pink	粉红色	ピンク	粉紅色
+15	동	east	东	東	東
+15	서	west	西	西	西
+15	남	south	南	南	南
+15	북	north	北	北	北
+15	앞	front	前	前	
+15	뒤	rear	后	後ろ	
+15	왼쪽	left	左	左	
+15	오른쪽	right	右	右	
+15	안	inside	里	中	
+15	밖	outside	外	外	
+15	아래 (밑)	below	下	下	
+15	위	above	上	上	
+15	가운데	middle	中间	真ん中	
+15	사이	between	之间	間	
+15	옆	next to	旁边	横	
+15	양쪽	both sides	两边	両側	兩쪽
+15	안쪽	the inside	里边	内側	
+15	바깥쪽	the outside	外边	外側	
+16	영 (공)	zero	零	0	零 (空)
+16	일 (하나)	one	一	一 (一つ)	一
+16	이 (둘)	two	二	二 (二つ)	二
+16	삼 (셋)	three	三	三 (三つ)	三
+16	사 (넷)	four	四	四 (四つ)	四
+16	오 (다섯)	five	五	五 (五つ)	五
+16	육 (여섯)	six	六	六 (六つ)	六
+16	칠 (일곱)	seven	七	七 (七つ)	七
+16	팔 (여덟)	eight	八	八 (八つ)	八
+16	구 (아홉)	nine	九	九 (九つ)	九
+16	십 (열)	ten	十	十 (とお)	十
+16	십일 (열하나)	eleven	十一	十一	十一
+16	십이 (열둘)	twelve	十二	十二	十二
+16	십삼 (열셋)	thirteen	十三	十三	十三
+16	십사 (열넷)	fourteen	十四	十四	十四
+16	십오 (열다섯)	fifteen	十五	十五	十五
+16	십육 (열여섯)	sixteen	十六	十六	十六
+16	십칠 (열일곱)	seventeen	十七	十七	十七
+16	십팔 (열여덟)	eighteen	十八	十八	十八
+16	십구 (열아홉)	nineteen	十九	十九	十九
+16	이십 (스물)	twenty	二十	二十	二十
+16	삼십 (서른)	thirty	三十	三十	三十
+16	사십 (마흔)	forty	四十	四十	四十
+16	오십 (쉰)	fifty	五十	五十	五十
+16	육십 (예순)	sixty	六十	六十	六十
+16	칠십 (일흔)	seventy	七十	七十	七十
+16	팔십 (여든)	eighty	八十	八十	八十
+16	구십 (아흔)	ninety	九十	九十	九十
+17	백	one hundred	一百	百	百
+17	천	one thousand	一千	千	千
+17	만	ten thousand	一万	一万	萬
+17	십만	one hundred thousand	十万	十万	十萬
+17	백만	one million	一百万	百万	百萬
+17	십억	one billion	十亿	十億	十億
+17	첫째	first (1st)	第一	1番目	
+17	둘째	second (2nd)	第二	2番目	
+17	셋째	third (3rd)	第三	3番目	
+17	넷째	fourth (4th)	第四	4番目	
+17	다섯째	fifth (5th)	第五	5番目	
+17	여섯째	sixth (6th)	第六	6番目	
+17	일곱째	seventh (7th)	第七	7番目	
+17	여덟째	eighth (8th)	第八	8番目	
+17	아홉째	ninth (9th)	第九	9番目	
+17	열 번째	tenth (10th)	第十	10番目	열 番째
+17	스무 번째	twentieth (20th)	第二十	20番目	스무 番째
+18	밥 한 그릇	a bowl of rice	一碗米饭	ご飯1杯	
+18	맥주 한 병	a bottle of beer	一瓶啤酒	ビール1本	麥酒 한 瓶
+18	콜라 한 캔	a can of coke	一听可乐	コーラ1缶	
+18	사과 한 상자 (박스)	a box of apples	一箱苹果	りんご1箱	沙果 한 箱子
+18	밀가루 한 봉지	a bag of flour	一袋面粉	小麦粉1袋	밀가루 한 封紙
+18	달걀 한 판 (30개)	a box of eggs (30 eggs)	一板鸡蛋(30个)	卵1パック(30個入り)	달걀 한 板 (30個)
+18	우유 한 팩	a carton of milk	一袋牛奶	牛乳1パック	牛乳 한 팩
+18	빵 한 조각	a piece of bread	一块面包	パン一切れ	빵 한 조각
+18	떡 한 접시	a plate of tteok	一碟年糕	餅一皿	떡 한 接匙
+18	휴지 한 두루마리	a roll of tissue paper	一卷卫生纸	トイレットペーパー1ロール	休紙 한 두루마리
+18	치약 한 통	a tube of toothpaste	一支牙膏	歯磨き粉1つ	齒藥 한 筒
+18	기름 한 숟가락	a spoon of oil	一勺油	油1さじ	
+19	분수	fractions	分数	分数	分數
+19	1/2 (2분의 1)	one half	二分之一	2分の1	二分의 一
+19	1/4 (4분의 1)	one fourth	四分之一	4分の1	四分의 一
+19	3/4 (4분의 3)	three fourths	四分之三	4分の3	四分의 三
+19	퍼센트	percent	百分比	パーセント	
+19	50% (50퍼센트)	fifty percent	百分之五十	50パーセント	
+19	길이	length	长度	長さ	
+19	높이	height	高度	高さ	
+19	깊이	depth	深度	深さ	
+19	넓이	width	宽度	幅	
+20	정오	noon	中午	正午	正午
+20	자정	midnight	午夜	夜中の12時	子正
+20	오전	morning	上午	午前	午前
+20	오후	afternoon	下午	午後	午後
+20	새벽	dawn	凌晨	明け方	
+20	아침	morning	早晨	朝	
+20	낮	day	白天	昼	
+20	저녁	evening	晚上	夕方	
+20	밤	night	夜	夜	
+20	시	hour	点	時	時
+20	분	minute	分	分	分
+20	초	second	秒	秒	秒
+21	1시 (한 시)	one o'clock	一点	1時	한 時
+21	2시 5분 (두 시 오 분)	five past two	两点五分	2時5分	두 時 五 分
+21	3시 10분 (세 시 십 분)	ten past three	三点十分	3時10分	세 時 十 分
+21	4시 15분 (네 시 십오 분)	fifteen past four	四点十五分	4時15分	네 時 十五 分
+21	7시 30분 (일곱 시 삼십 분)	seven thirty	七点三十分	7時30分	일곱 時 三十 分
+21	오전 7시 10분	seven ten in the morning	上午七点十分	午前7時10分	午前 七時 十分
+22	돈	money	钱	お金	
+22	화폐	currency	货币	貨幣	貨幣
+22	동전	coin	硬币	硬貨	銅錢
+22	지폐	paper money	纸币	紙幣	紙幣
+22	원	won	元	ウォン	
+22	10원 (십 원)	10 won	十元	10ウォン	十 원
+22	100원 (백 원)	100 won	一百元	100ウォン	百 원
+22	1,000원 (천 원)	1,000 won	一千元	1,000ウォン	千 원
+22	10,000원 (만 원)	10,000 won	一万元	10,000ウォン	萬 원
+23	수표	bank check	支票	小切手	手票
+23	신용 카드	credit card	信用卡	クレジットカード	信用 카드
+23	현금 카드	cash card	储蓄卡(现金卡)	キャッシュカード	現金 카드
+23	현금	cash	现金	現金	現金
+23	잔돈	small change	零钱	おつり	殘돈
+23	계산(서)	bill, check	清单	計算(書)	計算(書)
+23	영수증	receipt	发票	領収書	領收證
+23	지갑	wallet	钱包	財布	紙匣
+23	더치페이	paying separately	AA制	割り勘	
+23	결제	payment	结算	決済	決濟
+23	일시불	payment in full	一次付清	一回払い	一時拂
+23	할부	installment	分期付款	分割払い	割賦
+23	신용 불량	bad credit	信用不良	カード破産	信用 不良
+24	머리	head	头	頭	
+24	머리카락	hair	头发	髪の毛	
+24	이마	forehead	额头	額	
+24	눈	eyes	眼睛	目	
+24	눈썹	eyebrow	眉毛	眉	
+24	쌍꺼풀	double eyelid	双眼皮	二重まぶた	雙꺼풀
+24	눈동자	pupil	眼珠	瞳	
+24	코	nose	鼻子	鼻	
+25	입	mouth	嘴	口	
+25	턱	chin	下颌	あご	
+25	뺨 (볼)	cheek	腮	頬	
+25	귀	ear	耳朵	耳	
+25	입술	lips	嘴唇	唇	
+25	이	teeth	牙齿	歯	
+25	잇몸	gums	牙龈	歯茎	
+25	혀	tongue	舌头	舌	
+25	여드름	pimple	青春痘	にきび	
+25	털	hair (body)	毛	毛	
+25	주근깨	freckle	雀斑	そばかす	
+25	점	mole	痣	ほくろ	點
+25	턱수염	beard	山羊胡子	あごひげ	턱鬚髥
+25	콧구멍	nostril	鼻孔	鼻の穴	
+25	귓불	earlobe	耳垂儿	耳たぶ	
+25	머리 모양	hair style	发型	ヘアースタイル	머리 模樣
+25	짧은 머리	short hair	短发	ショートヘアー	
+25	긴 머리	long hair	长发	ロングヘアー	
+25	생머리	straight hair	直发	ストレートヘアー	生머리
+25	대머리	bald	秃头	はげ頭	
+25	파마머리	perm	卷发(烫发)	パーマヘアー	
+26	목	neck	脖子	首	
+26	어깨	shoulder	肩膀	肩	
+26	가슴	chest	胸脯	胸	
+26	팔	arm	胳膊	腕	
+26	손	hand	手	手	
+26	손가락	finger	手指头	手の指	
+26	손목	wrist	手腕	手首	
+26	손등	back of the hand	手背	手の甲	
+26	등	back	后背	背中	
+26	엉덩이	buttocks	臀部	尻	
+26	허리	waist	腰	腰	
+26	다리	leg	腿	脚	
+26	발	foot	脚	足	
+27	허벅지	inside of the thigh	大腿	内もも	
+27	무릎	knee	膝盖	膝	
+27	종아리	calf	小腿	ふくらはぎ	
+27	목구멍	throat	喉咙	喉	
+27	겨드랑이	armpit	腋窝	わき	
+27	팔꿈치	elbow	胳膊肘儿	肘	
+27	손톱	fingernail	手指甲	手の爪	
+27	손바닥	palm	手心	手のひら	
+27	발톱	toenail	脚指甲	足の爪	
+27	발꿈치	heel	脚后跟	かかと	
+27	발바닥	sole of the foot	脚心	足の裏	
+27	발목	ankle	脚腕	足首	
+27	발가락	toe	脚指头	足の指	
+27	배	abdomen	肚子	腹	
+27	배꼽	navel	肚脐	へそ	
+27	피부	skin	皮肤	皮膚	皮膚
+27	뼈	bone	骨头	骨	
+27	동맥	artery	动脉	動脈	動脈
+27	정맥	vein	静脉	静脈	靜脈
+27	엄지	thumb	拇指	親指	
+27	검지	index finger	食指	人差し指	
+27	중지	middle finger	中指	中指	中指
+27	약지	ring finger	无名指	薬指	藥指
+27	새끼손가락	little finger	小拇指	小指	
+27	내부 기관	internal organs	内脏器官	内部器官	內部 器官
+27	뇌	brain	脑	脳	腦
+27	심장	heart	心脏	心臓	心臟
+27	허파 (폐)	lung	肺	肺	(肺)
+27	간	liver	肝	肝臓	肝
+27	쓸개	gallbladder	胆囊	胆嚢	
+27	위	stomach	胃	胃	胃
+27	장	intestines	肠	腸	腸
+27	신장	kidney	肾脏	腎臓	腎臟
+27	방광	bladder	膀胱	膀胱	膀胱
+28	나이 (연령)	age	年龄	年齢	(年齡)
+28	아기	baby	婴儿	赤ちゃん	
+28	유아	infant	幼儿	乳児	幼兒
+28	어린이 (아이)	child	儿童, 小孩	子供	
+28	청소년	juvenile	青少年	青少年	靑少年
+28	소년	boy	少年	少年	少年
+28	소녀	girl	少女	少女	少女
+28	성인	adult	成人	成人	成人
+28	여자	woman	女人	女	女子
+28	남자	man	男人	男	男子
+28	어리다	to be young (child age)	年少	幼い	
+28	젊다	to be young	年轻	若い	
+28	중년	middle aged	中年	中年	中年
+28	늙다	to be old	年老	年を取る	
+28	연상	older	年长	年上	年上
+28	연하	younger	年少	年下	年下
+28	동갑	of the same age	同岁	同い年	同甲
+28	생일	birthday	生日	誕生日	生日
+28	유부남	married man	有妇之夫	既婚男性	有婦男
+28	유부녀	married woman	有夫之妇	既婚女性	有夫女
+28	임산부	pregnant woman	孕妇	妊婦	妊産婦
+28	독신	single	独身	独身	獨身
+28	가정	family, home, household	家庭	家庭	家庭
+28	신혼부부	newlywed couple	新婚夫妇	新婚夫婦	新婚夫婦
+28	신랑	groom	新郎	新郎	新郞
+28	신부	bride	新娘	新婦	新婦
+29	아가씨	unmarried woman	小姐	未婚の若い女性	
+29	청년	young man	青年	青年	靑年
+29	아줌마	ajumma, middle aged woman	大婶	おばさん	
+29	아저씨	ajeossi, adult man	大叔	おじさん	
+29	노인	old person	老人	老人	老人
+30	가족	family	家族	家族	家族
+30	할아버지 (조부)	grandfather	爷爷(祖父)	おじいさん(祖父)	(祖父)
+30	할머니 (조모)	grandmother	奶奶(祖母)	おばあさん(祖母)	(祖母)
+30	외할아버지 (외조부)	maternal grandfather	姥爷	おじいさん(母方の祖父)	外할아버지 (外祖父)
+30	외할머니 (외조모)	maternal grandmother	姥姥	おばあさん(母方の祖母)	外할머니 (外祖母)
+30	아빠 (아버지)	father	爸爸	お父さん	
+30	엄마 (어머니)	mother	妈妈	お母さん	
+30	형	elder brother of a man	哥哥	兄	兄
+30	오빠	elder brother of a woman	哥哥	兄	
+30	누나	elder sister of a man	姐姐	姉	
+30	언니	elder sister of a woman	姐姐	姉	
+30	나	I, me, myself	我	私	
+30	남동생	younger brother	弟弟	弟	男同生
+31	여동생	younger sister	妹妹	妹	女同生
+31	삼촌 (숙부)	uncle, younger brother of one's father	叔叔(叔父)	おじさん(父の兄弟)	三寸 (叔父)
+31	고모	paternal aunt	姑姑	おばさん(父の姉妹)	姑母
+31	고모부	husband of one's paternal aunt	姑父	おじさん(父の姉妹の夫)	姑母夫
+31	이모	maternal aunt	姨妈	おばさん(母の姉妹)	姨母
+31	외삼촌	maternal uncle	舅舅	おじさん(母方のおじ)	外三寸
+31	부모	parents	父母	両親	父母
+31	형제	brothers	兄弟	兄弟	兄弟
+31	자매	sisters	姐妹	姉妹	姉妹
+31	남매	brother and sister	兄妹	兄と妹、姉と弟	男妹
+31	부부	married couple	夫妇	夫婦	夫婦
+31	남편	husband	丈夫	夫	男便
+31	부인 (아내, 마누라)	wife	夫人(妻子, 老婆)	妻	夫人
+31	자식 (자녀)	child	儿女(子女)	子供	子息 (子女)
+31	딸	daughter	女儿	娘	
+31	아들	son	儿子	息子	
+31	장남 (큰아들)	first son	长子	長男	長男
+31	막내	lastborn	老幺	末っ子	
+31	손자	grandson	孙子	(男の)孫	孫子
+31	손녀	granddaughter	孙女	孫娘	孫女
+31	사촌	cousin	堂兄弟	いとこ	四寸
+31	조카	nephew, niece	侄子	甥、姪	
+31	시부모	parents of one's husband	公婆	夫の父母	媤父母
+31	시아버지	woman's father-in-law	公公	舅	媤아버지
+31	시어머니	woman's mother-in-law	婆婆	姑	媤어머니
+31	장인	man's father-in-law	岳父	義父	丈人
+31	장모	man's mother-in-law	岳母	義母	丈母
+31	사위	son-in-law	女婿	婿	
+31	며느리	daughter-in-law	儿媳妇	嫁	
+31	친척	relative	亲戚	親戚	親戚
+31	큰아버지	uncle, elder brother of one's father	伯父	伯父さん	
+31	숙모	aunt, wife of the younger brother of one's father	婶婶(叔母)	叔母さん	叔母
+31	이모부	husband of one's maternal aunt	姨夫	おじさん(母の姉妹の夫)	姨母夫
+31	외숙모	wife of one's maternal uncle	舅妈	おばさん(母方のおじの妻)	外叔母
+32	출생	birth	出生	出生	出生
+32	돌잔치	party marking a baby's first birthday	周岁宴	一歳の誕生日	
+32	입학식	entrance ceremony	入学典礼	入学式	入學式
+32	생일 파티	birthday party	生日宴	誕生日パーティー	生日 파티
+32	제대	discharge from the military	退伍	除隊	除隊
+32	졸업식	graduation ceremony	毕业典礼	卒業式	卒業式
+32	입사	entering a company	进公司	入社	入社
+32	결혼식	marriage ceremony	婚礼	結婚式	結婚式
+32	집들이	housewarming party	乔迁宴	引っ越し祝い	
+33	출산	giving birth	分娩	出産	出産
+33	승진	promotion	晋升	昇進	昇進
+33	사망	death	过世	死亡	死亡
+33	입대	entering the military	当兵	入隊	入隊
+33	약혼식	engagement ceremony	订婚仪式	婚約の式	約婚式
+33	신혼여행	honeymoon	蜜月旅行	新婚旅行	新婚旅行
+33	환갑 (회갑)	60th birthday	花甲	還暦	還甲 (回甲)
+33	장례식	funeral	葬礼	葬式	葬禮式
+33	제사	ancestral rites	祭礼	祭祀	祭祀
+33	성년식	coming-of-age ceremony	成年仪式	成人式	成年式
+35	기쁘다	to be happy	高兴	嬉しい	
+35	슬프다	to be sad	悲哀	悲しい	
+35	좋다	to be good	好	良い	
+35	싫다	to be disagreeable	不要/不喜欢	嫌いだ	
+35	웃다	to smile	笑	笑う	
+35	울다	to cry	哭	泣く	
+35	자랑스럽다	to be proud	骄傲	誇らしい	
+35	부끄럽다	to be shameful	惭愧	恥ずかしい	
+35	즐겁다	to be pleasant	愉快	楽しい	
+35	화나다	to get angry	生气	腹が立つ	火나다
+35	상쾌하다	to be refreshing	爽快	爽快だ	爽快하다
+35	불쾌하다	to be unpleasant	不快	不快だ	不快하다
+35	기분 좋다	to be in a good mood	心情好	気持ちが良い	氣分 좋다
+35	기분 나쁘다	to be in a bad mood	心情坏	不愉快だ	氣分 나쁘다
+35	재미있다	to be interesting	有趣儿	面白い	滋味있다
+35	재미없다	to be uninteresting	没趣儿	つまらない	滋味없다
+35	편하다	to be comfortable	方便	便利だ	便하다
+35	불편하다	to be uncomfortable	不便	不便だ	不便하다
+35	만족하다	to be satisfactory	满足	満足だ	滿足하다
+35	불만스럽다	to be dissatisfactory	不满	不満だ	不滿스럽다
+35	미워하다	to hate	讨厌	憎む	
+35	감사하다	to thank	感谢	感謝する	感謝하다
+35	수줍다	to be shy	害羞	内気だ	
+35	대견하다	to be admirable	了不起	感心だ	
+35	창피하다	to be embarrassed	羞愧	恥ずかしい	猖披하다
+35	혐오하다	to disgust	厌恶	嫌う	嫌惡하다
+35	무관심하다	to be indifferent	漠不关心	無関心だ	無關心하다
+35	질투하다	to be jealous	嫉妒	嫉妬する	嫉妬하다
+35	든든하다	to be strong, reliable	踏实	心強い	
+35	억울하다	to feel mistreated	冤枉	悔しい	抑鬱하다
+37	고맙다	to be thankful	谢谢	ありがたい	
+37	미안하다	to be sorry	抱歉	申し訳ない	未安하다
+37	좋아하다	to like	喜欢	好む	
+37	사랑하다	to love	爱	愛する	
+37	염려하다	to worry	担心	心配する	念慮하다
+37	부러워하다	to be envious of	羡慕	うらやましがる	
+37	외롭다	to be lonely	孤单	寂しい	
+37	우울하다	to be depressed	忧郁	憂鬱だ	憂鬱하다
+37	당황하다	to be confused	惊慌	あわてている	唐慌하다
+37	피곤하다	to be tired	累	疲れている	疲困하다
+37	신나다	to get in high spirits	开心, 兴致勃勃	夢中になる	
+37	졸리다	to feel sleepy	困(倦)	眠い	
+37	무섭다	to be scared	害怕	怖い	
+37	놀랍다	to be surprised	惊人	驚くべきだ	
+37	안심하다	to be relieved	放心	安心する	安心하다
+37	초조하다	to feel anxious	焦急	いらだっている	焦燥하다
+37	편안하다	to be peaceful	舒服	安らかだ	便安하다
+37	불안하다	to be insecure	不安	不安だ	不安하다
+37	생기 있다	to be animated, lively	有朝气	生き生きとしている	生氣 있다
+37	행복하다	to be happy	幸福	幸せだ	幸福하다
+37	불행하다	to be unfortunate	不幸	不幸だ	不幸하다
+37	침착하다	to be composed	沉着	落ち着いている	沈着하다
+37	만만하다	to be easy	小看	くみしやすい	
+37	지루하다	to be boring	乏味	退屈だ	
+37	자신 있다	to be confident	有信心	自信がある	自信 있다
+37	두렵다	to be afraid of	怕	恐ろしい	
+37	짜증 나다	to become annoyed	烦躁	苛立つ	
+37	심심하다	to be bored from inactivity	无聊	退屈だ	
+37	통쾌하다	to be gratifying	痛快	痛快だ	痛快하다
+37	답답하다	to be stuffy	烦闷	もどかしい	
+37	반갑다	to be pleased (to see you)	很高兴	嬉しい	
+38	점퍼 (잠바)	jumper	夹克	ジャンパー	
+38	바지	pants, trousers	裤子	ズボン	
+38	남방	buttondown shirt	衬衫	開襟シャツ	南方
+38	와이셔츠	(dress) shirt	男衬衫	ワイシャツ	
+38	조끼	vest	坎肩	チョッキ	
+38	원피스	dress	连衣裙	ワンピース	
+38	칠부바지	cropped pants	七分裤	七分ズボン	七部바지
+38	블라우스	blouse	女式衬衫	ブラウス	
+38	멜빵바지	pants with suspenders	背带裤	つりズボン	
+38	티셔츠	T-shirt	T恤衫	Tシャツ	
+38	반바지	short pants	短裤	半ズボン	半바지
+38	웨딩드레스	wedding dress	婚纱	ウエディングドレス	
+39	턱시도	tuxedo	(男)礼服	タキシード	
+39	스웨터	sweater	毛衣	セーター	
+39	면바지	cotton pants	棉裤	コットンパンツ	綿바지
+39	치마	skirt	裙子	スカート	
+39	상의	upper garment	上衣	上着	上衣
+39	투피스	two-piece dress	套装	ツーピース	
+39	청바지	blue jeans	牛仔裤	ジーンズ	靑바지
+39	니트	knit	针织衣	ニット	
+40	코트	coat, overcoat	大衣	コート	
+40	모피 코트	fur coat	毛皮大衣	毛皮コート	毛皮 코트
+40	트렌치코트	trench coat	防水衣	トレンチコート	
+40	카디건	cardigan	开襟毛线衣	カーディガン	
+40	무스탕	Mustang (sheepskin coat)	羊皮短大衣	羊皮コート	
+40	파카	parka	派克	パーカー	
+40	가죽 코트	leather coat	皮大衣	レザーコート	
+40	한복	Korean clothing, hanbok	韩服	韓服	韓服
+40	신사복	(man's) suit	男装	紳士服	紳士服
+40	숙녀복	(woman's) suit	女装	婦人服	淑女服
+40	아동복	children's wear	童装	子供服	兒童服
+40	유아복	clothing for infants	婴儿服装	乳児服	幼兒服
+40	양복	(man's) suit	西服	洋服	洋服
+40	정장	formal wear	正装	正装	正裝
+40	캐주얼	casual wear	便装	カジュアル	
+40	파자마	pajamas	睡衣裤	パジャマ	
+40	가운	gown, robe	睡袍	ガウン	
+40	무늬	patterns	纹儿	柄	
+40	줄무늬	striped	条纹	縞柄	
+40	물방울무늬	polka dotted	水珠纹	水玉模様	
+40	체크무늬	checkered	格纹	チェック	
+40	꽃무늬	flower pattern	花纹	花柄	
+41	비옷 (우비)	rain coat	雨衣	レインコート	비옷 (雨備)
+41	수영복	swimsuit	泳装	水着	水泳服
+41	스키복	ski suit	滑雪运动服	スキーウェアー	스키服
+41	작업복	work clothes	工作服	作業服	作業服
+41	교복	school uniform	校服	学校の制服	校服
+41	트레이닝복 (운동복)	sweat suit, sportswear	运动服	トレーニングウェア(運動着)	트레이닝服 (運動服)
+41	유니폼	uniform	制服	ユニホーム	
+41	잠옷	sleepwear, pajamas	睡衣	寝巻き	
+41	사이즈	size	型号	サイズ	
+41	옷감	cloth textures	衣料	生地	
+41	면	cotton	棉	綿	綿
+41	마	hemp	麻	麻	麻
+41	실크 (견)	silk	绢	絹	(絹)
+41	나일론	nylon	尼龙	ナイロン	
+41	울	wool	毛	ウール	
+42	속옷	underwear	内衣	下着	
+42	트렁크 팬티 (사각팬티)	boxer shorts	平口内裤	トランクス	트렁크 팬티 (四角팬티)
+42	삼각팬티	briefs	三角内裤	ブリーフ	三角팬티
+42	러닝셔츠	undershirts	背心	ランニングシャツ	
+42	브래지어	bra	胸罩	ブラジャー	
+42	팬티	underpants	内裤	パンティー	
+42	슬립	slip	衬裙	スリップ	
+42	팬티스타킹	pantyhose	连裤丝袜	パンティーストッキング	
+42	스타킹	stockings	长统袜	ストッキング	
+43	신발	footwear	鞋	履物	
+43	구두	leather shoes	皮鞋	靴	
+43	하이힐	high heels	高跟鞋	ハイヒール	
+43	운동화	sneakers, sports shoes	运动鞋	運動靴	運動靴
+43	등산화	mountaineering boots	登山鞋	登山靴	登山靴
+43	부츠	boots	靴子	ブーツ	
+43	샌들	sandals	凉鞋	サンダル	
+43	고무신	rubber shoes	胶皮鞋	ゴム靴	고무
+43	장화	rain boots	长筒鞋	長靴	長靴
+43	밑창	sole	鞋底	靴底	
+43	굽	heel	鞋跟	かかと	
+43	끈	shoestrings	鞋带	紐	
+43	구둣주걱	shoehorn	鞋拔	靴べら	
+43	슬리퍼	slippers	拖鞋	スリッパ	
+44	모자	hat	帽子	帽子	帽子
+44	가방	bag	包	鞄	
+44	야구 모자	baseball cap	棒球帽	野球帽	野球 帽子
+44	중절모	soft hat, felt hat	礼帽	中折れ帽子	中折帽
+44	털모자	knitted cap	毛线帽	毛糸の帽子	털帽子
+44	숄더백	shoulder bag	挂肩式皮包	ショルダーバッグ	
+44	핸드백	handbag	手提包	ハンドバッグ	
+44	서류 가방	briefcase	文件包	ブリーフケース	書類 가방
+44	배낭	backpack	背包	リュックサック	背囊
+44	등산 모자	mountain climbing hat	登山帽	登山帽	登山 帽子
+44	선캡	visor	太阳帽	サンバイザー	
+45	시계	watch	手表	時計	時計
+45	팔찌	bracelet	手镯(手链)	腕輪	
+45	반지	ring	戒指	指輪	半指
+45	목걸이	necklace	项链	ネックレス	
+45	귀걸이	earring	耳环	イヤリング	
+45	발찌	ankle bracelet	脚镯(脚链)	足輪	
+45	브로치	brooch	胸针	ブローチ	
+45	스카프	scarf	丝巾	スカーフ	
+45	넥타이	necktie	领带	ネクタイ	
+45	넥타이핀	tie pin	领带夹	ネクタイピン	
+45	손수건	handkerchief	手绢	ハンカチ	손手巾
+45	벨트 (혁대)	belt	腰带	ベルト	벨트 (革帶)
+45	안경	eyeglasses	眼镜	眼鏡	眼鏡
+45	선글라스	sunglasses	墨镜(太阳镜)	サングラス	
+45	목도리	winter scarf	围巾	マフラー	
+45	장갑	gloves	手套	手袋	掌匣
+45	마스크	mask	口罩	マスク	
+45	귀마개	earflaps	耳盖	耳あて	
+45	머리띠	headband	发带	ヘアバンド	
+45	머리핀	hairpin	发夹	ヘアピン	
+45	양말	socks	袜子	靴下	洋襪
+46	화장품	cosmetics	化妆品	化粧品	化粧品
+46	스킨 (화장수)	skin conditioner	化妆水	スキン(化粧水)	스킨 (化粧水)
+46	로션	lotion	乳液	ローション	
+46	크림	cream	面霜	クリーム	
+46	파운데이션	foundation	粉底液	ファンデーション	
+46	파우더	powder	散粉	パウダー	
+46	콤팩트	compact (case)	粉饼	コンパクト	
+46	마스카라	mascara	睫毛膏	マスカラ	
+46	아이섀도	eye shadow	眼影	アイシャドー	
+46	아이브로펜슬	eyebrow pencil	眉笔	アイブロウペンシル	
+46	립스틱	lipstick	口红	リップスティック	
+46	매니큐어	manicure	指甲油	マニキュア	
+46	손톱깎이	nail clipper	指甲刀	爪切り	
+46	향수	perfume	香水	香水	香水
+46	팩	facial pack	面膜	パック	
+46	화장 솜	cotton pads	化妆棉	コットン	化粧 솜
+46	자외선 차단제	sun block	防晒霜	紫外線カット剤	紫外線 遮斷劑
+47	옷을 갈아입다 / 벗다	to change / remove clothes	换衣服 / 脱	服を着替える / 脱ぐ	
+47	단추를 채우다 / 풀다	to fasten / undo a button	扣扣子 / 解扣子	ボタンをかける / 外す	
+47	안경을 쓰다 / 벗다	to wear / remove eyeglasses	戴眼镜 / 摘	眼鏡をかける / 外す	眼鏡을 쓰다 / 벗다
+47	모자를 쓰다 / 벗다	to wear / remove hat	戴帽子 / 摘	帽子を被る / 取る	帽子를 쓰다 / 벗다
+47	시계를 차다 / 풀다	to wear / remove wristwatch	戴手表 / 摘	時計をはめる / 外す	時計를 차다 / 풀다
+47	넥타이를 매다 / 풀다	to tie / untie necktie	系领带 / 解	ネクタイを締める / 外す	
+47	가방을 들다	to carry a bag	拿包	鞄を持つ	
+47	가방을 메다	to wear a bag (on the back)	背包	鞄を担ぐ	
+47	반지를 끼다 / 빼다	to wear / remove a ring	戴戒指 / 摘	指輪をはめる / 外す	半指를 끼다 / 빼다
+47	장갑을 끼다 / 벗다	to wear / remove gloves	戴手套 / 摘	手袋をはめる / 脱ぐ	掌匣을 끼다 / 벗다
+47	양말을 신다 / 벗다	to wear / remove socks	穿袜子 / 脱	靴下を履く / 脱ぐ	洋襪을 신다 / 벗다
+47	구두를 신다 / 벗다	to wear / remove (leather) shoes	穿皮鞋 / 脱	靴を履く / 脱ぐ	
+48	세탁	laundry (washing)	洗涤	洗濯	洗濯
+49	건조대	clothes rack	晾衣架	物干し台	乾燥臺
+49	옷걸이	hanger	衣架	ハンガー	
+49	빨래집게	clothes pin	晾衣夹	洗濯バサミ	
+49	빨랫비누	laundry soap (bar form)	肥皂	洗濯せっけん	
+49	섬유 유연제	fabric conditioner	纤维柔软剂	繊維柔軟剤	纖維 柔軟劑
+49	세제	detergent	洗衣粉	洗剤	洗劑
+49	탈수기	drying machine	甩干机	脱水機	脫水機
+49	세탁기	laundry machine	洗衣机	洗濯機	洗濯機
+49	빨랫감	laundry	洗涤物	洗濯物	
+49	빨래 바구니	laundry basket	洗衣筐	洗濯かご	
+49	다리미판	ironing board	熨斗架	アイロン台	다리미板
+49	다리미	iron	熨斗	アイロン	
+49	분무기	sprayer	喷水器	噴霧器	噴霧器
+49	빨랫줄	clothes line	晾衣绳	洗濯物の干しひも	
+49	드라이할 것	dry clean	需干洗	ドライすること	
+49	다리미 온도	iron temperature	熨烫温度	アイロンの温度	다리미 溫度
+50	야채	vegetables	蔬菜	野菜	野菜
+50	감자	potato	土豆	ジャガイモ	
+50	고구마	sweet potato	红薯(地瓜)	さつまいも	
+50	오이	cucumber	黄瓜	きゅうり	
+50	호박	squash, pumpkin	南瓜	かぼちゃ	
+50	토마토	tomato	西红柿(番茄)	トマト	
+50	배추	Chinese cabbage	白菜	白菜	白菜
+50	옥수수	corn	玉米	とうもろこし	玉蜀黍
+50	당근	carrot	胡萝卜	人参	唐根
+50	양배추	cabbage	卷心菜	キャベツ	洋배추
+50	마늘	garlic	大蒜	にんにく	
+50	고추	red hot pepper	辣椒	唐辛子	
+50	콩	bean	豆	豆	
+50	양파	onion	洋葱	玉ねぎ	洋파
+50	파	green onion	葱	ネギ	
+50	상추	lettuce	生菜	サンチュ	
+50	콩나물	bean sprouts	大豆芽	豆もやし	
+51	과일	fruits	水果	果物	果일
+51	사과	apple	苹果	りんご	沙果
+51	배	pear	梨	梨	
+51	귤	mandarin orange	橘子	みかん	橘
+51	오렌지	orange	橙子	オレンジ	
+51	포도	grape	葡萄	ブドウ	葡萄
+51	딸기	strawberry	草莓	イチゴ	
+51	수박	watermelon	西瓜	スイカ	
+51	참외	chamoe, oriental melon	香瓜	マクワウリ	
+51	감	persimmon	柿子	柿	
+51	복숭아	peach	桃	桃	
+51	레몬	lemon	柠檬	レモン	
+51	바나나	banana	香蕉	バナナ	
+52	생선	fish (food)	鲜鱼	魚	生鮮
+52	해산물	marine products, seafood	海产物	海産物	海産物
+52	문어	octopus	章鱼	タコ	文魚
+52	오징어	cuttlefish, squid	鱿鱼(墨斗鱼)	イカ	
+52	꽁치	mackerel pike	秋刀鱼	サンマ	
+52	갈치	hairtail	带鱼	タチウオ	
+52	고등어	mackerel	青鱼	サバ	
+52	장어	eel	鳗鱼	ウナギ	長魚
+52	새우	shrimp, prawn	虾	エビ	
+52	게	crab	螃蟹	カニ	
+52	멍게	ascidian	海囊	ホヤ	
+52	해삼	sea cucumber	海参	ナマコ	海蔘
+52	굴	oyster	牡蛎	カキ	
+52	조개	shellfish	贝	貝	
+52	꼬막	ark shell	泥蚶	ハイガイ	
+52	홍합	sea mussel	贻贝	ムールガイ	紅蛤
+53	육류	meats	肉类	肉類	肉類
+53	돼지고기	pork	猪肉	豚肉	
+53	삼겹살	boned rib of pork	五花肉	三枚肉	三겹살
+53	족발	pig trotters	猪蹄	豚足	足발
+53	햄	ham	火腿	ハム	
+53	소시지	sausage	香肠	ソーセージ	
+53	베이컨	bacon	腊肠	ベーコン	
+53	소고기 (쇠고기)	beef	牛肉	牛肉	
+53	안심	tenderloin	牛筋间肉	ヒレ	
+53	등심	sirloin	里脊肉	ロース	등心
+53	꼬리	oxtail	牛尾	尾	
+53	우족	beef feet	牛蹄	牛の脚	牛足
+53	갈비	ribs	牛排	カルビ	
+53	닭고기	chicken (meat)	鸡肉	鶏肉	
+53	오리고기	duck (meat)	鸭肉	カモ肉	
+54	음료	beverages	饮料	飲み物	飮料
+54	생수	spring water	矿泉水	ミネラルウォーター	生水
+54	우유	milk	牛奶	牛乳	牛乳
+54	요구르트	yogurt	酸奶	ヨーグルト	
+54	커피	coffee	咖啡	コーヒー	
+54	팥빙수	red bean sherbet	红豆牛奶冰	カキ氷	팥氷水
+54	오렌지 주스	orange juice	橙汁	オレンジジュース	
+54	포도 주스	grape juice	葡萄汁	ブドウジュース	葡萄 주스
+54	복숭아 주스	peach juice	桃汁	ピーチジュース	
+54	딸기 주스	strawberry juice	草莓汁	イチゴジュース	
+54	토마토 주스	tomato juice	西红柿汁(番茄汁)	トマトジュース	
+54	당근 주스	carrot juice	胡萝卜汁	キャロットジュース	唐根 주스
+55	차	tea	茶	お茶	茶
+55	인삼차	ginseng tea	人参茶	人参茶	人蔘茶
+55	녹차	green tea	绿茶	緑茶	綠茶
+55	홍차	black tea	红茶	紅茶	紅茶
+55	술	alcoholic drinks	酒	酒	
+55	소주	soju	烧酒	焼酎	燒酒
+55	맥주	beer	啤酒	ビール	麥酒
+55	막걸리	makgeoli	米酒	マッコリ	
+55	생강차	ginger tea	生姜茶	生姜湯	生薑茶
+55	대추차	jujube tea	枣茶	ナツメ茶	대추茶
+55	유자차	citron tea	柚子茶	ゆず湯	柚子茶
+55	과일주	fruit wine	果子酒	果実酒	과일酒
+55	포도주	grape wine	葡萄酒	葡萄酒	葡萄酒
+55	매실주	plum brandy	杨梅酒	梅酒	梅實酒
+56	한식	Korean food	韩餐	韓国料理	韓食
+56	불고기	bulgogi	烤肉	プルゴギ	
+56	비빔밥	bibimbap	拌饭	ビビンバ	
+56	냉면	naengmyeon (cold noodles)	冷面	冷麺	冷麪
+56	국수	noodles	面条	麺類	
+56	칼국수	kalguksu (knife-cut noodles)	切面	カルグクス	
+56	만둣국	dumpling soup	饺子汤	マンドゥクック(餃子入りスープ)	饅頭국
+56	떡국	rice cake soup	米糕汤	トックック(お雑煮)	
+56	김치찌개	kimchi jjigae	泡菜汤	キムチチゲ	
+56	된장찌개	doenjang jjigae	大酱汤	テンジャンチゲ	된醬찌개
+56	부대찌개	budae jjigae	什锦汤(锅)	プデチゲ	部隊찌개
+56	순두부찌개	sundubu jjigae	嫩豆腐汤	スンドゥブチゲ(豆腐チゲ)	순豆腐찌개
+56	갈비탕	galbitang	排骨汤	カルビタン	갈비湯
+56	삼계탕	samgyetang	参鸡汤	サムゲタン	蔘鷄湯
+56	설렁탕	seolleongtang	牛杂碎汤	ソルロンタン	설렁湯
+56	육개장	yukgaejang	细丝牛肉汤	ユッケジャン	肉개醬
+56	버섯전골	mushroom jeongol	蘑菇火锅	キノコ鍋	버섯煎骨
+57	분식	snack food	小吃	軽食	粉食
+57	김밥	gimbap	紫菜卷饭	のり巻き	
+57	떡볶이	tteokbokki	炒米糕	トッポッキ	
+57	어묵	eomuk (fish cake)	鲜鱼凉粉	かまぼこ	魚묵
+57	순대	sundae (Korean sausage)	米肠	スンデ(豚の腸詰め)	
+57	라면	ramyeon	方便面	ラーメン	
+57	쫄면	jjolmyeon	劲道面	チョルミョン	쫄麪
+57	떡	rice cake	米糕(年糕)	餅	
+57	인절미	injeolmi	糯米糕	インジョルミ	
+57	시루떡	sirutteok	蒸糕	シルトック	
+57	송편	songpyeon	松糕	ソンピョン	松편
+57	가래떡	garaetteok	条糕	カレトック	
+57	수제비	sujebi	面片汤	すいとん	
+57	호떡	hotteok	烙饼	ホットック	胡떡
+57	약과	yakgwa	炸甜果	ヤッカ	藥果
+58	중식	Chinese food	中餐	中国料理	中食
+58	자장면	jajangmyeon	炸酱面	ジャージャー麺	炸醬麪
+58	짬뽕	jjamppong	大杂烩面	チャンポン	
+58	울면	ulmyeon	温面	五目あんかけソバ	溫麪
+58	군만두	toasted dumplings	煎饺子	焼きギョーザ	군饅頭
+58	물만두	water-boiled dumplings	水饺子	水ギョーザ	물饅頭
+58	탕수육	sweet-and-sour pork	糖醋肉	酢豚	糖醋肉
+58	팔보채	eight-treasure stir-fry	八宝菜	八宝菜	八寶菜
+58	마파두부	mapo tofu	麻婆豆腐	マーボ豆腐	麻婆豆腐
+58	꽃빵	steamed twisted roll	花卷	中国蒸しパン	
+58	고추잡채	chilli chop suey	辣椒杂菜	コチュチャプチェ	고추雜菜
+58	해파리냉채	cold dish of jellyfish	凉拌海蜇	クラゲの冷菜	해파리冷菜
+58	깐풍기	fried chicken in garlic sauce	干烹鸡	鶏のピリ辛炒め	乾烹鷄
+58	양장피	cold vegetable dish	拌凉皮	両張皮	兩張皮
+58	잡채밥	chop suey rice	杂菜饭	チャプチェパプ	雜菜밥
+59	일식	Japanese food	日餐	日本料理	日食
+59	생선회	sashimi	生鱼片	刺身	生鮮膾
+59	생선 초밥 (스시)	sushi	寿司	寿司	生鮮 醋밥
+59	김초밥	nori maki	紫菜饭卷	のり巻き	김醋밥
+59	유부 초밥	inari sushi	油腐寿司	いなり寿司	油腐 醋밥
+59	알밥	rice topped with fish roe	鱼仔拌饭	魚卵混ぜご飯	
+59	돈가스	pork cutlet	猪排	豚カツ	豚가스
+59	생선 가스	fish cutlet	鱼排	魚フライ	生鮮 가스
+59	장어구이	broiled eel	烤鳗鱼	ウナギの蒲焼	長魚구이
+59	우동	udon	乌冬面	うどん	
+59	메밀국수	soba noodles	荞麦面	ざるそば	
+60	양식	Western food	西餐	洋食	洋食
+60	비프스테이크	beef steak	牛排	ビーフステーキ	
+60	비프커틀릿	beef cutlet	炸牛排	ビーフカツレツ	
+60	스프	soup	汤	スープ	
+60	샐러드	salad	沙拉	サラダ	
+60	스파게티	spaghetti	意大利面	スパゲッティー	
+60	카레라이스	curry rice	咖喱饭	カレーライス	
+60	샌드위치	sandwich	三明治	サンドイッチ	
+60	피자	pizza	比萨饼	ピザ	
+60	프라이드치킨	fried chicken	炸鸡	フライドチキン	
+61	과자	confectionery, snacks	饼干	お菓子	菓子
+61	쿠키	cookie	饼干	クッキー	
+61	빵	bread, pastry	面包	パン	
+61	케이크	cake	蛋糕	ケーキ	
+61	사탕	candy	糖果	飴	砂糖
+61	초콜릿	chocolate	巧克力	チョコレート	
+61	아이스크림	ice cream	冰淇淋	アイスクリーム	
+61	비스킷	biscuit	酥饼	ビスケット	
+61	파이	pie	派	パイ	
+61	껌	gum	口香糖	ガム	
+62	식료품	foodstuff	食品	食料品	食料品
+62	쌀	rice	米	米	
+62	보리	barley	麦	麦	
+62	밀가루	flour	白面	小麦粉	
+62	두부	tofu	豆腐	豆腐	豆腐
+62	미역	brown seaweed	海带	わかめ	
+62	당면	Chinese noodles (glass noodles)	粉条	春雨	唐麪
+62	국수	noodles	面条	麺類	
+62	김	dry laver	海苔	海苔	
+62	스파게티 면	spaghetti noodles	意大利面	スパゲッティーの麺	스파게티 麪
+62	마요네즈	mayonnaise	蛋黄酱	マヨネーズ	
+62	케첩	ketchup	番茄酱	ケチャップ	
+62	버터	butter	黄油	バター	
+63	마가린	margarine	人造黄油	マーガリン	
+63	치즈	cheese	奶酪	チーズ	
+63	꿀	honey	蜂蜜	蜂蜜	
+63	잼	jam	果酱	ジャム	
+63	된장	doenjang	大酱	みそ	된醬
+63	고추장	gochujang	辣椒酱	唐辛子みそ	고추醬
+63	깨	sesame	芝麻	ゴマ	
+63	고춧가루	chilli powder	辣椒粉	唐辛子の粉	
+63	후춧가루	ground pepper	胡椒粉	コショウ	胡椒가루
+63	설탕	sugar	糖	砂糖	雪糖
+63	소금	salt	盐	塩	
+63	간장	soy sauce	酱油	醤油	간醬
+63	참기름	sesame oil	香油	ごま油	
+63	식초	vinegar	醋	酢	食醋
+63	식용유	cooking oil	食用油	食用油	食用油
+63	컵라면	cup ramyeon	杯装方便面	カップラーメン	
+63	양념	seasonings	调料	薬味	
+63	조미료	artificial seasoning	调味料	調味料	調味料
+63	젓갈	salted fish	鱼籽浆	塩辛	
+63	통조림	canned foods	罐头	缶詰	桶조림
+63	과식	overeating	过食	食べ過ぎ	過食
+63	과음	overdrinking	酗酒	飲み過ぎ	過飮
+63	금식	fasting	禁食	断食	禁食
+63	후식	dessert	甜点	デザート	後食
+63	군것질	snacking between meals	零食	間食	
+63	다이어트	diet	减肥	ダイエット	
+63	짜다	to be salty	咸	塩辛い	
+63	맵다	to be hot, spicy	辣	辛い	
+63	달다	to be sweet	甜	甘い	
+63	쓰다	to be bitter	苦	苦い	
+63	시다	to be sour	酸	酸っぱい	
+63	싱겁다	to be bland	淡	味が薄い	
+64	메뉴	menu	菜单	メニュー	
+64	불고기 버거	bulgogi burger	烤肉汉堡	プルゴギバーガー	
+64	치즈 버거	cheese burger	奶酪汉堡	チーズバーガー	
+64	새우 버거	shrimp burger	虾肉汉堡	シュリンプバーガー	
+66	김치	kimchi	泡菜	キムチ	
+66	배추를 소금물에 절이다	to soak Chinese cabbage in salted water	用盐水腌白菜	白菜を塩水に漬ける	
+66	무를 채 썰다	to cut and slice radish	把萝卜切丝	大根を千切りにする	
+66	총각김치	chonggak kimchi (young radish)	小萝卜泡菜	チョンガーキムチ	總角김치
+66	파김치	pa kimchi (scallion)	葱泡菜	ネギのキムチ	
+66	깍두기	kkakdugi (radish kimchi)	萝卜块儿泡菜	カクテギ	
+66	동치미	dongchimi (watery radish kimchi)	萝卜水泡菜	トンチミ	
+67	밥상	(traditional) dining table	饭桌	食膳	밥床
+67	젓가락	chopsticks	筷子	箸	
+67	숟가락	spoon	勺子	スプーン	
+67	국그릇	soup bowl	汤碗	吸い物椀	
+67	밥그릇	rice bowl	饭碗	茶碗	
+67	접시	plate, dish	盘子	皿	接匙
+67	종지	small bowl	小碗	調味料容器	鍾子
+67	뚝배기	earthenware bowl	沙锅	土鍋	
+67	밥	rice (cooked)	饭	ご飯	
+67	국	soup, broth	汤	汁	
+67	냄비 받침	pot stand	锅垫儿	鍋敷き	
+67	국자	ladle	汤勺	しゃくし	
+67	반찬 그릇	side dish plate	小碟子	おかずの皿	飯饌 그릇
+67	밥주걱	rice scoop	饭勺	しゃもじ	
+65	치킨 버거	chicken burger	鸡肉汉堡	チキンバーガー	
+65	주문대 (계산대)	counter	收银台	カウンター	注文臺 (計算臺)
+65	컵	cup	杯子	コップ	
+65	스트로 (빨대)	straw	吸管	ストロー	
+65	딸기잼	strawberry jam	草莓酱	イチゴジャム	
+65	물티슈	wet tissue	湿巾	ウェットティッシュ	
+65	프렌치프라이	French fries	炸薯条	フライドポテト	
+65	팥빙수	patbingsu, red-bean sherbet	红豆牛奶冰	カキ氷	팥氷水
+65	콘 샐러드	corn salad	玉米沙拉	コーンサラダ	
+65	치킨	fried chicken	炸鸡	フライドチキン	
+65	핫도그	hot dog	热狗	ホットドッグ	
+65	치즈 스틱	cheese stick	奶酪条	チーズスティック	
+65	세트 메뉴	set menu	套餐	セットメニュー	
+65	햄버거	hamburger	汉堡包	ハンバーガー	
+65	아르바이트생	part-timer	打工生	アルバイト	아르바이트生
+65	이름표	name tag	名签	名札	이름票
+65	회원 카드	membership card	会员卡	会員カード	會員 카드
+65	포장	take out	包装	包装	包裝
+65	분리수거함	recycling bins	分类垃圾桶	分別ゴミ回収箱	分離收去函
+68	식당 (음식점)	restaurant	餐厅	食堂(飲食店)	食堂 (飮食店)
+68	차림표 (메뉴)	menu	菜单	メニュー	차림票
+68	냅킨	napkin	餐巾纸	ナプキン	
+68	양념 통	condiment jar	调料盒	調味料容器	양념 桶
+68	개인 접시	individual dish	个人用碟子	銘々皿	個人 接匙
+68	쟁반	tray	盘子	お盆	錚盤
+68	수저통	spoon stand	餐具盒	箸入れ	수저筒
+68	테이블	table	餐桌	テーブル	
+69	정수기	water purifier	净水器	浄水器	淨水器
+69	물수건	wet towel	湿巾	おしぼり	물手巾
+69	살균 소독기	sterilization device	杀菌消毒器	殺菌消毒機	殺菌 消毒器
+69	휴대용 가스레인지	portable gas stove	携带用煤气灶	携帯用ガスコンロ	携帶用 가스레인지
+69	종업원	employee	服务员	店員	從業員
+69	가격표	price list	价格表	価格表	價格表
+69	재떨이	ashtray	烟灰缸	灰皿	
+69	예약석	reserved seat	预约席	予約席	豫約席
+69	금연석	no smoking seat	禁烟席	禁煙席	禁煙席
+69	주방장	head chef	厨师长	コック長	廚房長
+69	주인	owner	主人	主人	主人
+69	이쑤시개	toothpick	牙签	爪楊枝	
+69	셀프서비스	self service	自助服务	セルフサービス	
+69	자동판매기 (자판기)	vending machine	自动售货机	自動販売機	自動販賣機 (自販機)
+69	주문하다	to order	点菜	注文する	注文하다
+69	예약하다	to make a reservation	预约	予約する	豫約하다
+69	배달하다	to deliver	送外卖	配達する	配達하다
+70	아파트	apartment	公寓	マンション	
+70	1층	first floor	一楼	1階	一層
+70	2층	second floor	二楼	2階	二層
+70	비상구	emergency exit	安全出口	非常口	非常口
+70	계단	stairs	楼梯	階段	階段
+70	엘리베이터 (승강기)	elevator	电梯	エレベーター	(昇降機)
+70	관리실 (경비실)	guard box	门卫室	管理室(警備室)	管理室 (警備室)
+71	주차장	parking lot	停车场	駐車場	駐車場
+71	놀이터	playground	儿童游乐场	遊び場	
+71	단독 주택	single-unit housing	单独住宅	一戸建ての家	單獨 住宅
+71	집	house, home	房子	家	
+71	정원	garden	庭园	庭	庭園
+71	대문	gate	大门	門	大門
+71	초인종 (벨)	doorbell	门铃	呼び鈴(ベル)	招人鐘
+71	우편함	mailbox	邮件箱	郵便受け	郵便函
+71	연립주택	row houses	连排住宅	テラスハウス	聯立住宅
+71	빌라	villa	公寓	(高級な)マンション	
+71	가옥	house (building)	房屋	家屋	家屋
+71	문패	doorplate	门牌	表札	門牌
+71	마당	yard	院子	中庭	
+71	옥상	rooftop	楼顶	屋上	屋上
+71	양로원	retirement home	养老院	老人ホーム	養老院
+71	유치원	kindergarten	幼儿园	幼稚園	幼稚園
+71	어린이집	day care center	托儿所	子供の家	
+71	관리비	management fees	管理费	管理費	管理費
+71	전기세	electricity fees	电费	電気代	電氣稅
+71	수도세	water fees	水费	水道代	水道稅
+71	전화세	telephone fees	电话费	電話代	電話稅
+71	재산세	property tax	财产税	財産税	財産稅
+71	자동차세	auto tax	汽车税	自動車税	自動車稅
+71	보험료	insurance fee	保险费	保険料	保險料
+72	주방	kitchen	厨房	キッチン	廚房
+72	찬장	cupboard	厨具柜	食器棚	饌欌
+72	그릇	vessel, bowl, dish	餐具	食器	
+72	선반	shelf	搁板	棚	
+72	식기세척기	dishwasher	洗碗机	食器洗い機	食器洗滌機
+72	싱크대	sink	洗涤槽	流し台	싱크臺
+72	칼	knife	菜刀	包丁	
+72	도마	cutting board	菜板	まな板	
+72	믹서	blender	搅拌机	ミキサー	
+72	커피 메이커	coffee maker	咖啡机	コーヒーメーカー	
+73	냉장고	refrigerator	冰箱	冷蔵庫	冷藏庫
+73	쌀통	rice container	米桶	米びつ	쌀桶
+73	전기밥솥	electric rice cooker	电饭锅	電気炊飯器	電氣밥솥
+73	환풍기	ventilation fan	排风扇	換気扇	換風機
+73	주전자	kettle	水壶	やかん	酒煎子
+73	가스레인지	gas stove	煤气炉	ガスレンジ	
+73	전자레인지	microwave oven	微波炉	電子レンジ	電子레인지
+73	오븐	oven	烤箱	オーブン	
+73	종이 타월	paper towel	厨房纸巾	キッチンタオル	
+73	토스터	toaster	烤面包机	トースター	
+73	식탁	dining table	饭桌	食卓	食卓
+73	냄비	pot	锅	鍋	
+73	거품기	eggbeater	泡沫机	泡だて器	거품器
+73	김치냉장고	kimchi refrigerator	泡菜冰箱	キムチ冷蔵庫	김치冷藏庫
+73	조리대	kitchen table	烹调台	調理台	調理臺
+73	팬	pan	平锅	ファン	
+73	체	strainer	筛子	ふるい	
+73	식탁보	tablecloth	饭桌布	テーブルクロス	食卓褓
+73	볶다	to fry, stir-fry	炒	炒める	
+73	삶다	to boil	煮	茹でる	
+73	튀기다	to deep-fry	炸	揚げる	
+73	끓이다	to boil (soup)	煮(汤)	煮る	
+73	설거지를 하다	to do the dishes	洗碗	皿洗いをする	
+74	거실	living room	大厅	居間	居室
+74	천장	ceiling	天花板	天井	天障
+74	형광등	fluorescent lamp	日光灯	蛍光灯	螢光燈
+74	전구	light bulb	电灯泡	電球	電球
+74	벽	wall	墙壁	壁	壁
+74	창문	window	窗户	窓	窓門
+74	책장	bookcase	书柜	本棚	冊欌
+74	커튼	curtain	窗帘	カーテン	
+74	쿠션	cushion	软垫儿	クッション	
+74	소파	sofa	沙发	ソファー	
+74	탁자	table	茶桌	テーブル	卓子
+74	카펫	carpet	地毯	カーペット	
+74	마룻바닥	wooden floor	地板	板の間	
+74	에어컨	air conditioner	空调	エアコン	
+74	오디오	stereo	音响	オーディオ	
+74	화분	flowerpot	花盆	植木鉢	花盆
+74	베란다	veranda	阳台	ベランダ	
+75	침실	bedroom	卧室	寝室	寢室
+75	화장대	dressing table	化妆台	化粧台	化粧臺
+75	거울	mirror	镜子	鏡	
+75	옷장	wardrobe	衣柜	洋服ダンス	옷欌
+75	시계	clock	钟	時計	時計
+75	스탠드	stand (lamp)	台灯	電気スタンド	
+75	침대	bed	床	ベッド	寢臺
+75	베개	pillow	枕头	枕	
+75	시트	sheet	床单	シーツ	
+75	이불	bedding, quilt	被子	布団	
+75	매트리스	mattress	床垫	マットレス	
+75	방바닥	bare floor	地板	部屋の床	房바닥
+75	침대 커버	bedspread	床罩	ベッドカバー	寢臺 커버
+75	담요	blanket	毯子	毛布	毯褥
+75	전등	electric light	电灯	電気	電燈
+76	욕실	bathroom	浴室	浴室	浴室
+76	수건	towel	毛巾	タオル	手巾
+76	화장지	toilet paper	卫生纸	トイレットペーパー	化粧紙
+76	면도기	shaver, razor	剃须刀	かみそり	面刀器
+76	샴푸	shampoo	洗发精	シャンプー	
+76	린스 (컨디셔너)	conditioner	护发素	リンス(コンディショナー)	
+76	치약	toothpaste	牙膏	歯磨き粉	齒藥
+76	칫솔	toothbrush	牙刷	歯ブラシ	
+76	수도꼭지	faucet	水龙头	蛇口	水道꼭지
+77	세면대	washstand	洗面台	洗面台	洗面臺
+77	비누	soap	香皂	石鹸	
+77	샤워 커튼	shower curtain	浴帘	シャワーカーテン	
+77	샤워기	shower head	淋浴器	シャワー	샤워器
+77	변기	toilet bowl	马桶	便器	便器
+77	타일	tile	瓷砖	タイル	
+77	배수구	drain	排水口	排水口	排水口
+77	욕조	bathtub	浴缸	浴槽	浴槽
+77	체중계	scale	体重称	体重計	體重計
+77	콘택트렌즈	contact lenses	隐形眼镜	コンタクトレンズ	
+77	헤어 드라이기	hair dryer	吹风机	ドライヤー	
+77	거품	bubbles, foam	泡沫	泡	
+77	세숫대야	washbasin	洗脸盆	洗面器	洗手대야
+77	바가지	dipper, scoop	瓢儿	ひしゃく	
+77	샤워를 하다	to shower	洗澡	シャワーを浴びる	
+77	세수를 하다	to wash one's face	洗脸	顔を洗う	洗手를 하다
+77	면도하다	to shave	刮胡子	ひげを剃る	面刀하다
+77	목욕을 하다	to bathe	洗澡	入浴する	沐浴을 하다
+78	청소 용구	cleaning devices	清扫工具	掃除用具	淸掃 用具
+78	청소기	vacuum cleaner	吸尘器	掃除機	淸掃機
+78	물걸레	wet floorcloth	湿布	濡れ雑巾	
+78	마른걸레	dry floorcloth	干布	乾いた雑巾	
+78	먼지떨이	duster	掸子	はたき	
+78	고무장갑	rubber gloves	橡皮手套	ゴム手袋	고무掌匣
+78	쓰레기봉투	garbage bag	垃圾袋	ゴミ袋	쓰레기封套
+78	빗자루	broom	扫把	ほうき	
+79	쓰레받기	dustpan	垃圾铲	ちり取り	
+79	스펀지	sponge	海绵	スポンジ	
+79	양동이	metal bucket	白铁罐	バケツ	洋동이
+79	자루걸레	mop	拖把	モップ	
+79	쓰레기통	trash can	垃圾桶	ゴミ箱	쓰레기桶
+79	앞치마	apron	围裙	エプロン	
+79	수세미	scrubber	碗刷子	たわし	
+79	두건	headscarf	头巾	頭巾	頭巾
+79	사닥다리 (사다리)	ladder	梯子	はしご	
+79	살충제	insecticide	防虫剂	防虫剤	殺蟲劑
+79	방향제	aromatic substance	芳香剂	芳香剤	芳香劑
+79	소독	disinfectant	消毒	消毒	消毒
+79	파출부 (가정부)	maid	小时工	派出婦 / 家政婦	派出婦 (家政婦)
+79	청소하다	to clean	打扫	掃除する	淸掃하다
+79	쓰레기를 버리다	to throw trash away	扔垃圾	ゴミを捨てる	
+80	공구	tools	工具	工具	工具
+80	삽	shovel	铲子	シャベル	
+80	도끼	ax	斧头	斧	
+80	망치	hammer	锤子	かなづち	
+80	볼트	bolt	螺栓	ボルト	
+80	너트	nut	螺丝母	ナット	
+80	줄자	measuring tape	卷尺	巻尺	
+80	못	nail	钉子	釘	
+80	나사	screw	螺丝钉	ねじ	螺絲
+81	톱	saw	锯	のこぎり	
+81	드릴	drill	钻孔机	ドリル	
+81	드라이버	screwdriver	改锥	ドライバー	
+81	스패너	wrench	扳手	スパナー	
+81	펜치	pliers	铁钳	ペンチ	
+81	페인트 붓	paint brush	油漆刷子	ペイント筆	
+81	페인트	paint	油漆	ペイント	
+81	흙손	trowel	泥刀	こて	
+81	끌	chisel	凿子	鑿(のみ)	
+81	손수레	handcart	手推车	手押し車	
+81	전선	electric wire	电线	電線	電線
+81	배터리	battery	电池	バッテリー	
+81	파이프	pipe	钢管	パイプ	
+81	가스	gas	煤气	ガス	
+81	계량기	gauge	计量器	計量器	計量器
+81	물뿌리개	sprinkling can	洒水器	じょうろ	
+81	호스	hose	胶皮管	ホース	
+81	고장 나다	to malfunction	出故障	故障する	故障 나다
+82	교실	classroom	教室	教室	敎室
+82	화이트보드	white board	白板	ホワイトボード	
+82	선생님	teacher	老师	先生	先生님
+82	칠판	blackboard	黑板	黒板	漆板
+82	지구본	globe	地球仪	地球儀	地球本
+82	탁자	table	写字台	テーブル	卓子
+82	의자	chair	椅子	椅子	椅子
+82	책상	desk	书桌	机	冊床
+82	학생	student	学生	学生	學生
+83	지도	map	地图	地図	地圖
+83	복도	hallway	走廊	廊下	複道
+83	분필	chalk	粉笔	チョーク	粉筆
+83	칠판지우개	blackboard eraser	黑板擦儿	黒板消し	漆板지우개
+83	지시봉	pointer	指挥棒	指示棒	指示棒
+83	책가방	book bag	书包	学生かばん	冊가방
+83	책	book	书	本	冊
+83	공책	notebook	笔记本	ノート	空冊
+83	필통	pencil case	笔筒	筆箱	筆筒
+83	보드 마커	board marker	白板笔	ボードマーカー	
+83	국기	national flag	国旗	国旗	國旗
+83	게시판	bulletin board	公告栏	掲示板	揭示板
+83	스피커	speaker	喇叭, 扩音机	スピーカー	
+83	출석	attendance	考勤	出席	出席
+83	결석	absence	缺席	欠席	缺席
+83	조퇴	leaving early	早退	早退	早退
+83	지각	arriving late	迟到	遅刻	遲刻
+83	휴강	cancelled lecture	停课	休講	休講
+83	교과서	textbook	教科书	教科書	敎科書
+83	연습장	notebook (for practice)	练习本	練習帳	練習帳
+83	사전	dictionary	词典	辞書	辭典
+83	전자사전	electric dictionary	电子词典	電子辞書	電子辭典
+83	입학	school admittance	入学	入学	入學
+83	졸업	graduation	毕业	卒業	卒業
+83	전학	transfer schools	转学	転校	轉學
+83	짝	desk mate	伴儿	ペア	
+83	질문하다	to ask a question	提问	質問する	質問하다
+83	대답하다	to answer	回答	答える	對答하다
+83	숙제	homework	作业	宿題	宿題
+83	토론하다	to debate	讨论	討論する	討論하다
+83	발표하다	to announce, present	发表	発表する	發表하다
+83	단어를 외우다	to memorize a word	背单词	単語を覚える	單語를 외우다
+84	학교 시설	school facilities	学校设施	学校の施設	學校 施設
+84	강의실	lecture room	教室	講義室	講義室
+84	도서관	library	图书馆	図書館	圖書館
+84	기숙사	dormitory	宿舍	学生寮	寄宿舍
+84	학생 식당	student cafeteria	学生食堂	学生食堂	學生 食堂
+85	체육관	gymnasium	体育馆	体育館	體育館
+85	강당	lecture hall, auditorium	礼堂	講堂	講堂
+85	운동장	playground	操场	運動場	運動場
+85	농구 코트	basketball court	篮球场	バスケットコート	籠球 코트
+85	테니스 코트	tennis court	网球场	テニスコート	
+85	수영장	swimming pool	游泳馆	プール	水泳場
+85	야외 음악당	outdoor music venue	露天音乐堂	野外音楽堂	野外 音樂堂
+85	정문	main gate	正门	正門	正門
+85	본관	main building	主楼	本館	本館
+85	학생회관	student center	学生会馆	学生会館	學生會館
+85	동아리 방	club room	活动小组房	サークル室	동아리 房
+85	실험실	laboratory	实验室	実験室	實驗室
+85	미술실	art room	美术室	美術室	美術室
+85	음악실	music room	音乐室	音楽室	音樂室
+85	탈의실	changing room	更衣室	脱衣室	脫衣室
+85	서점	bookstore	书店	書店	書店
+85	문방구	stationery store	文具店	文房具店	文房具
+85	공중전화	public phone	公用电话	公衆電話	公衆電話
+85	분수대	fountain	喷泉	噴水	噴水臺
+85	벤치	bench	长椅	ベンチ	
+85	후문	rear gate	后门	裏門	後門
+86	도서 (책)	book	图书	図書, 本	圖書 (冊)
+86	도서명	book title	图书名	書名	圖書名
+86	저자명	author's name	作者姓名	著者名	著者名
+86	출판사명	publisher's name	出版社名	出版社名	出版社名
+86	휴게실	lounge	休息室	休憩室	休憩室
+86	자료실	data / material room	资料室	資料室	資料室
+87	서가	bookstack	书架	書架	書架
+87	신문	newspaper	报纸	新聞	新聞
+87	잡지	magazine	杂志	雑誌	雜誌
+87	백과사전	encyclopedia	百科全书	百科事典	百科事典
+87	사서	librarian	图书管理员	司書	司書
+87	주제어	keyword	主题词	キーワード	主題語
+87	검색어	search word	搜索词	検索語	檢索語
+87	학생증	student ID	学生证	学生証	學生證
+87	대출	book borrowing	借书	貸し出し	貸出
+87	반납	book return	还书	返却	返納
+87	바코드	bar code	条形码	バーコード	
+87	열람실	reading room	阅览室	閲覧室	閱覽室
+87	복사실	copy room	复印室	複写室	複寫室
+87	복사하다	to photocopy	复印	コピーする	複寫하다
+87	책을 빌리다	to borrow a book	借书	本を借りる	冊을 빌리다
+88	시험	test, exam	考试	試験	試驗
+88	필기시험	written test	笔试	筆記試験	筆記試驗
+88	시험지	test paper	试卷	試験用紙	試驗紙
+88	답안지	answer sheet	答卷	解答用紙	答案紙
+88	이름	name	姓名	名前	
+88	번호	number	学号	番号	番號
+88	문제	question, problem	考题	問題	問題
+88	듣기 시험	listening test	听力考试	聞き取り試験	듣기 試驗
+88	랩실 (어학실)	language laboratory	语音室	LL教室	(語學室)
+88	연필	pencil	铅笔	鉛筆	鉛筆
+88	볼펜	ballpoint pen	圆珠笔	ボールペン	
+88	지우개	eraser	橡皮	消しゴム	
+88	컴퍼스	compass	圆规	コンパス	
+88	자	ruler	尺子	物差し	
+88	삼각자	set square, triangle	三角尺	三角定規	三角자
+88	각도기	protractor	量角器	分度器	角度器
+89	유치원	kindergarten	幼儿园	幼稚園	幼稚園
+89	초등학교	elementary school	小学	小学校	初等學校
+89	중학교	middle school	初中	中学校	中學校
+89	고등학교	high school	高中	高校	高等學校
+89	대학교	university	大学	大学	大學校
+89	대학원	graduate school	研究生院	大学院	大學院
+89	학생회	student association	学生会	学生会	學生會
+89	동아리	clubs	社团	サークル	
+89	축제	festival	联欢节	大学祭	祝祭
+89	소풍	picnic	郊游	遠足	逍風
+89	수학여행	school excursion	修学旅行	修学旅行	修學旅行
+89	졸업 여행	graduation trip	毕业旅行	卒業旅行	卒業 旅行
+89	체육 대회 (운동회)	sports tournament	运动会	体育大会(運動会)	體育 大會 (運動會)
+89	여름방학	summer vacation	暑假	夏休み	여름放學
+89	겨울방학	winter vacation	寒假	冬休み	겨울放學
+89	1학기	the first semester	一学期	一学期	一學期
+89	2학기	the second semester	二学期	二学期	二學期
+90	사무실	office	办公室	事務室	事務室
+90	블라인드	blind	遮帘	ブラインド	
+90	캐비닛	cabinet	橱柜	キャビネット	
+90	서류함	filing cabinet	文件箱	書類箱	書類函
+90	책꽂이	bookstand	书架	本立て	冊꽂이
+90	파티션	partition	隔板	パーティション	
+90	컴퓨터	computer	电脑	パソコン	
+90	책상	desk	办公桌	机	冊床
+90	서랍	drawer	抽屉	引き出し	
+91	휴지통	wastepaper basket	垃圾桶	ゴミ箱	休紙桶
+91	전화기	telephone	电话机	電話機	電話機
+91	원형 테이블	round table	圆桌	円形テーブル	圓形 테이블
+91	팩스	fax machine	传真机	ファックス	
+91	회의실	meeting room	会议室	会議室	會議室
+91	주식회사	stock company	股份公司	株式会社	株式會社
+91	대기업	conglomerate	大企业	大企業	大企業
+91	중소기업	medium-sized company	中小企业	中小企業	中小企業
+91	사장실	president's office	经理办公室	社長室	社長室
+91	비서	secretary	秘书	秘書	祕書
+91	신입 사원	new employee	新职员	新入社員	新入 社員
+91	이력서	resume	履历表	履歴書	履歷書
+91	자기소개서	written personal introduction	自我介绍书	自己推薦書	自己紹介書
+91	연봉	annual salary	年薪	年俸	年俸
+91	월급	monthly salary	月薪	月給	月給
+91	휴가	vacation	休假	休暇	休暇
+91	출장	business trip	出差	出張	出張
+91	야근	night duty, working late	夜班	残業	夜勤
+91	회식	eating out with coworkers	公司聚餐	会食	會食
+91	거래처	client, customer	客户	取引先	去來處
+91	매출액	(amount of) sales	销售额	売上高	賣出額
+91	인사하다	to greet	打招呼	挨拶する	人事하다
+91	명함을 주고받다	to exchange business cards	交换名片	名刺を交換する	名銜을 주고받다
+91	악수하다	to shake hands	握手	握手する	握手하다
+91	회의하다	to have a meeting	开会	会議する	會議하다
+91	협상하다	to negotiate	协商	交渉する	協商하다
+92	명함	business card	名片	名刺	名銜
+92	다이어리	diary, date book	记事本	ダイアリ	
+92	계산기	calculator	计算器	計算機	計算機
+92	인주	red stamping ink	印泥	朱肉	印朱
+92	도장	seal, stamp	印章	はんこ、印鑑	圖章
+92	탁상용 달력	desktop calendar	台历	卓上カレンダー	卓上用 달력
+92	포스트잇	post-it	便条	ポストイット	
+92	메모지	scratch paper	便笺	メモ用紙	메모紙
+92	가위	scissors	剪刀	はさみ	
+92	출근하다	to go to work	上班	出勤する	出勤하다
+92	퇴근하다	to leave work	下班	退勤する	退勤하다
+92	보고서	report	报告书	報告書	報告書
+93	전화	telephone	电话	電話	電話
+93	유선 전화기	wired telephone	有线电话	有線電話機	有線 電話機
+93	무선전화기	cordless phone	无绳电话机	無線電話機	無線電話機
+93	별표	asterisk button	星号键	星印	별標
+93	우물 정	pound button	井字键	シャープ	우물 井
+93	재다이얼	redial	重播	リダイアル	再다이얼
+93	휴대 전화 (핸드폰)	mobile phone	手机	携帯(電話)	携帶 電話
+93	자동 응답기	answering machine	电话留言机	留守番電話	自動 應答機
+93	메시지	message	信息	メッセージ	
+93	문자메시지	text message	短信	文字メッセージ	文字메시지
+93	통화 중	busy, call in progress	通话中	通話中	通話 中
+93	전화를 걸다 / 끊다	to call / hang up the phone	打电话 / 挂电话	電話をかける / 切る	電話를 걸다 / 끊다
+94	데스크톱 컴퓨터	desktop computer	台式电脑	デスクトップパソコン	
+94	디스크드라이브	disk drive	磁盘驱动器	ディスクドライブ	
+94	전원 스위치	power switch	电源开关	電源スイッチ	電源 스위치
+94	모니터 (화면)	monitor	显示器	モニター / 画面	(畫面)
+94	키보드 (자판)	keyboard	键盘	キーボード	(字板)
+94	마우스	mouse	鼠标	マウス	
+94	마우스 패드	mouse pad	鼠标垫	マウスパッド	
+94	모뎀	modem	调制解调器	モデム	
+94	멀티탭	extension cord	多用分接头	マルチタップ	
+95	프린터	printer	打印机	プリンター	
+95	스캐너	scanner	扫描仪	スキャナー	
+95	노트북컴퓨터	laptop	笔记本电脑	ノートパソコン	
+95	초고속 인터넷	high speed internet	宽带因特网	超高速インターネット	超高速 인터넷
+95	바이러스	virus	病毒	ウイルス	
+95	해킹	hacking	黑客侵入	ハッキング	
+95	하드 디스크	hard disk	硬盘	ハードディスク	
+95	사용 설명서	manual	使用说明书	使用説明書	使用 說明書
+95	컴퓨터를 켜다 / 끄다	to turn on / off computer	开 / 关电脑	パソコンをつける / 消す	
+95	파일을 저장하다	to save a file	保存文件	ファイルを保存する	파일을 貯藏하다
+95	파일을 삭제하다	to delete a file	删除文件	ファイルを削除する	파일을 削除하다
+95	다운받다	to download	下载	ダウンロードする	
+96	아이디	ID, username	登录名	ID	
+96	비밀번호	password	密码	パスワード	祕密番號
+96	받은 편지함	inbox	收件夹	受信トレイ	받은 便紙函
+96	보낸 편지함	outbox	寄件夹	送信トレイ	보낸 便紙函
+96	발신자	sender	发送人	発信者	發信者
+96	수신자	recipient	收件人	受信者	受信者
+96	제목	subject	题目	題名	題目
+96	편지	letter	信	手紙	便紙
+96	수신 확인	confirmation of receipt	收信确认	受信確認	受信 確認
+96	주소록	contacts	通讯录	住所録	住所錄
+96	메일 주소	mail address	邮件地址	メールアドレス	메일 住所
+96	스팸메일 차단	spam block	邮件过滤	スパムメール遮断	스팸메일 遮斷
+97	첨부 파일	attachment	附件	添付ファイル	添附 파일
+97	로그인	login	登录	ログイン	
+97	도움말	help	帮助	ヘルプ	
+97	취소	cancel	取消	取り消し	取消
+97	다음 페이지	next page	下一页	次のページ	
+97	공지 사항	notifications	公告	お知らせ	公知 事項
+97	환경 설정	settings, preferences	背景设置	環境設定	環境 設定
+97	채팅	chatting	网上聊天	チャット	
+97	회신하다	to reply	回信	返信する	回信하다
+97	저장하다	to save	保存	保存する	貯藏하다
+98	공장	factory	工厂	工場	工場
+98	창고	warehouse	仓库	倉庫	倉庫
+98	지게차	forklift	铲车	フォークリフト	지게車
+98	타임 클록 (시간 기록 시계)	time clock	打卡机	タイムクロック	(時間 記錄 時計)
+98	컨베이어 벨트	conveyer belt	组装带	ベルトコンベア	
+98	근로자 (노동자)	worker (laborer)	工人	勤労者(労働者)	勤勞者 (勞動者)
+98	부품	parts	零部件	部品	部品
+98	조립라인	assembly line	组装线	組み立てライン	組立라인
+98	생산하다	to produce	生产	生産する	生産하다
+98	소비하다	to consume	消费	消費する	消費하다
+98	제조하다	to manufacture	制造	製造する	製造하다
+98	수송하다	to ship, freight	输送	輸送する	輸送하다
+98	운반하다	to transport	搬运	運搬する	運搬하다
+98	주문하다	to order	订购	注文する	注文하다
+98	디자인하다	to design	设计	デザインする	
+99	안전모	safety helmet	安全帽	ヘルメット	安全帽
+99	보호안경	protective eyewear	保护眼镜	保護メガネ	保護眼鏡
+99	안전 마스크	safety mask	安全口罩	安全マスク	安全 마스크
+99	호흡 마스크	respirator mask	呼吸口罩	呼吸マスク	呼吸 마스크
+99	안전 장화	safety boots	安全靴子	安全長靴	安全 長靴
+99	안전 조끼	safety vest	安全坎肩	安全チョッキ	安全 조끼
+99	소화기	fire extinguisher	消火器	消火器	消火器
+99	전기 위험	electric hazard	触电危险	電気危険	電氣 危險
+99	인화 물질	flammable material	易燃物	引火物質	引火 物質
+99	독성	toxic	毒性	毒性	毒性
+99	방사능	radioactive	放射能	放射能	放射能
+100	병원	hospital	医院	病院	病院
+100	병실 (입원실)	hospital room	病房	病室(入院部屋)	病室 (入院室)
+100	간호사	nurse	护士	看護士	看護師
+100	의사	doctor	大夫(医生)	医者	醫師
+100	간병인	caregiver	护理人	看病人	看病人
+100	환자	patient	病人	患者	患者
+100	링거	Ringer's solution (IV drip)	点滴	点滴	
+101	가습기	humidifier	加湿器	加湿器	加濕器
+101	청진기	stethoscope	听诊器	聴診器	聽診器
+101	주사	injection	注射	注射	注射
+101	체온계	thermometer	体温表	体温計	體溫計
+101	붕대	bandage	绷带	包帯	繃帶
+101	혈압계	blood pressure gauge	血压计	血圧計	血壓計
+101	종합병원	general hospital	综合医院	総合病院	綜合病院
+101	진찰실	examination room	门诊室	診察室	診察室
+101	응급실	emergency room	急诊室	救急室	應急室
+101	수술실	operating room	手术室	手術室	手術室
+101	산부인과	obstetrics and gynecology	妇产科	産婦人科	産婦人科
+101	소아과	pediatrics	儿科	小児科	小兒科
+101	내과	internal medicine	内科	内科	內科
+101	외과	surgery	外科	外科	外科
+101	안과	ophthalmology	眼科	眼科	眼科
+101	이비인후과	ENT	耳鼻喉科	耳鼻咽喉科	耳鼻咽喉科
+101	정신과	psychiatry	神经科	精神科	精神科
+101	피부과	dermatology	皮肤科	皮膚科	皮膚科
+101	성형외과	plastic surgery	整形外科	成形外科	成形外科
+101	치과	dentistry	口腔科	歯科	齒科
+101	한의원	Oriental medicine clinic	韩医院	漢方医院	韓醫院
+101	침	acupuncture needle	针	針	鍼
+101	한약	Oriental medicine	韩药	漢方薬	韓藥
+101	입원하다	to be admitted (to hospital)	住院	入院する	入院하다
+101	수술하다	to operate	做手术	手術する	手術하다
+101	퇴원하다	to be discharged	出院	退院する	退院하다
+102	증상	symptom	症状	症状	症狀
+102	질병	disease	疾病	疾病	疾病
+102	두통	headache	头痛	頭痛	頭痛
+102	치통	toothache	牙痛	歯痛	齒痛
+102	복통	stomachache	腹痛	腹痛	腹痛
+102	요통	lumbago	腰痛	腰痛	腰痛
+102	귀앓이	earache	耳痛	耳の痛み	
+102	목 아픔	sore throat	咽喉痛	喉の痛み	
+103	코막힘	stuffed nose	鼻塞	鼻づまり	
+103	오한	chills	恶寒	悪寒	惡寒
+103	구토	vomiting	呕吐	嘔吐	嘔吐
+103	발진	skin rash	出疹子	発疹	發疹
+103	고열	high fever	高烧	高熱	高熱
+103	감기	a cold	感冒	風邪	感氣
+103	빈혈	anemia	贫血	貧血	貧血
+103	물집	blister	水泡	水膨れ	
+103	베인 상처	cut wound	刀伤	切り傷	베인 傷處
+103	멍	bruise	淤血	あざ	
+103	암	cancer	癌症	癌	癌
+103	당뇨병	diabetes	糖尿病	糖尿病	糖尿病
+103	뇌졸중	stroke	中风	脳卒中	腦卒中
+103	고혈압	high blood pressure	高血压	高血圧	高血壓
+103	저혈압	low blood pressure	低血压	低血圧	低血壓
+103	알레르기	allergy	过敏性反应	アレルギー	
+103	비염	rhinitis	鼻炎	鼻炎	鼻炎
+103	홍역	measles	麻疹	麻疹	紅疫
+103	수두	chicken pox	水痘	水ぼうそう	水痘
+103	치매	dementia	痴呆	痴呆	癡呆
+103	멀미	nausea, motion sickness	晕车	乗り物酔い	
+103	독감	influenza	重感冒	インフルエンザ	毒感
+103	설사	diarrhea	腹泻	下痢	泄瀉
+103	변비	constipation	便秘	便秘	便祕
+103	예방주사	inoculation	预防针	予防注射	豫防注射
+104	약국	pharmacy	药店	薬局	藥局
+104	약사	pharmacist	药师	薬剤師	藥師
+104	처방전	prescription	处方	処方箋	處方箋
+104	응급치료 상자 (구급상자)	first aid kit	急救箱	救急箱	應急治療 箱子 (救急箱子)
+104	파스	poultice (pain relief patch)	膏药	貼り薬	
+104	반창고	adhesive bandage	橡皮膏	絆創膏	絆瘡膏
+105	가제 (거즈)	gauze	脱脂纱布	ガーゼ	
+105	삼각 붕대	triangular bandage	三角绷带	三角巾	三角 繃帶
+105	안대	eye patch	眼罩	眼帯	眼帶
+105	항생 연고	antibiotic ointment	抗生软膏	抗生物質軟膏	抗生 軟膏
+105	소독약	disinfectant	消毒药	消毒薬	消毒藥
+105	캡슐 약	capsule	胶囊	カプセル薬	캡슐 藥
+105	알약	pill	药丸	錠剤	알藥
+105	가루약	powdered medicine	药粉	粉薬	가루藥
+105	시럽	syrup	糖浆	シロップ	
+105	소화제	digestive medicine	消化剂	消化剤	消化劑
+105	해열제	fever remedy	退烧药	解熱剤	解熱劑
+105	진통제	pain killer	镇痛剂	鎮痛剤	鎭痛劑
+105	연고	ointment	软膏	軟膏	軟膏
+105	보청기	hearing aid	助听器	補聴器	補聽器
+105	공기청정기	air cleaner	空气净化器	空気清浄機	空氣淸淨機
+105	다치다	to injure (oneself)	受伤	怪我をする	
+105	약을 먹다	to take medicine	吃药	薬を飲む	藥을 먹다
+106	은행	bank	银行	銀行	銀行
+106	통장	bankbook	存折	通帳	通帳
+106	창구	teller window	窗口	窓口	窓口
+106	은행원	bank employee	银行职员	銀行員	銀行員
+106	대기자 번호표	queue number ticket	等候票	待合番号	待機者 番號票
+106	전광판	electric billboard	电光板	電光掲示板	電光板
+106	경비원	guard	警卫	警備員	警備員
+107	감시용 카메라	security camera	监视用摄像头	監視用カメラ	監視用 카메라
+107	자동 현금 인출기	ATM	自动取款机	自動現金引き出し機	自動 現金 引出機
+107	돋보기안경	reading glasses	花镜	老眼鏡	돋보기眼鏡
+107	계좌 번호	account number	账号	口座番号	計座 番號
+107	신분증	personal identification	身份证	身分証明書	身分證
+107	서명 (사인)	signature	签字	サイン	署名
+107	수수료	fee	手续费	手数料	手數料
+107	예금	deposit, savings	存款	預金	預金
+107	적금	installment savings	定期储蓄	積立金	積金
+107	대출	loan	贷款	貸し出し	貸出
+107	이자	interest	利息	利子	利子
+107	자동 이체	automated transfer	自动转账	自動振込	自動 移替
+107	공과금	public duties, utility bills	税金	公共料金	公課金
+107	복권	lottery	彩票	宝くじ	福券
+107	입금하다	to deposit	存钱	入金する	入金하다
+107	출금하다	to withdraw	取钱	出金する	出金하다
+108	우체국	post office	邮局	郵便局	郵遞局
+108	봉투	envelope	信封	封筒	封套
+108	우편 번호	postal code	邮编	郵便番号	郵便 番號
+108	보내는 사람	sender	发件人	差出人	
+108	우표	stamp	邮票	切手	郵票
+108	우체국 소인	postmark	邮局印章	郵便局の消印	郵遞局 消印
+109	받는 사람	recipient	收件人	受取人	
+109	엽서	postcard	明信片	はがき	葉書
+109	카드	card	卡片	カード	
+109	소포	package	包裹	小包	小包
+109	저울	scale	秤	秤	
+109	우체통	mailbox	邮箱	郵便ポスト	郵遞筒
+109	우체부	letter carrier, postman	邮递员	郵便配達人	郵遞夫
+109	빠른 우편	express delivery	快速邮件	速達	빠른 郵便
+109	등기	registered mail	挂号邮件	書留	登記
+109	속달	special delivery	快邮	速達	速達
+109	국제 우편	international post	国际邮件	国際郵便	國際 郵便
+109	반송	returned mail	退回	返送	返送
+109	택배	home delivery	快递	宅配	宅配
+110	미용실	beauty salon	美容店	美容室	美容室
+110	이발소	barbershop	理发店	理髪店	理髮所
+110	거울	mirror	镜子	鏡	
+110	젤	hair gel	定型液	ジェル	
+110	스프레이	hair spray	定型剂	スプレー	
+110	무스	mousse	摩丝	ムース	
+110	가운 (숄)	gown	工作服	ガウン(ショール)	
+110	미용사	beautician	美容师	美容師	美容師
+111	빗	comb	梳子	櫛	
+111	드라이어	dryer	吹风机	ドライヤー	
+111	잡지	magazine	杂志	雑誌	雜誌
+111	캡	cap	电热帽	キャップ	
+111	스팀기	steamer	蒸汽机	スチーム機	스팀機
+111	이발사	barber	理发员	理髪師	理髮師
+111	위생복	sanitary gown	卫生服	衛生服	衛生服
+111	전기면도기	electric shaver	电动剃胡刀	電気かみそり	電氣面刀器
+111	염색약	hair dye	染发剂	ヘアカラーリング剤	染色藥
+111	샘플	sample	样品	サンプル	
+111	컷	cut	剪	カット	
+111	파마	perm	卷发	パーマ	
+111	할인	discount	优惠	割引	割引
+111	단골	regular customer / favorite place	常光顾的商店	得意先	
+111	머리를 자르다	to cut one's hair	剪头发	髪を切る	
+111	염색하다	to dye (one's hair)	染发	染める	染色하다
+112	백화점	department store	百货商店	デパート	百貨店
+112	쇼핑센터	shopping center	购物中心	ショッピングセンター	
+112	문화 센터	cultural center	文化活动中心	文化センター	文化 센터
+112	전문 식당가	restaurant floor	餐厅	食堂街	專門 食堂街
+112	가전제품	electronics, home appliances	家电	家電製品	家電製品
+112	보석	jewelry	珠宝	宝石	寶石
+113	지하 1층	basement floor 1	地下一层	地下1階	地下 一層
+113	에스컬레이터	escalator	自动扶梯	エスカレーター	
+113	안내 데스크	information desk	接待处	案内カウンター	案內 데스크
+113	상품권	gift certificate	商品券	商品券	商品券
+113	할인 쿠폰	discount coupon	优惠券	割引クーポン	割引 쿠폰
+113	주차권	parking ticket	停车卡	駐車券	駐車券
+113	직원 (판매원)	employee (salesperson)	销售员	職員(販売員)	職員 (販賣員)
+113	정상가 (정가)	regular price	定价	標準価格(定価)	正常價 (定價)
+113	세일가 (할인가)	sale price	打折价	セール価格(割引価格)	세일價 (割引價)
+113	사다 (구입하다)	to buy, purchase	买	買う(購入する)	(購入하다)
+113	팔다 (판매하다)	to sell	卖	売る(販売する)	(販賣하다)
+113	지불하다	to pay	支付	支払う	支拂하다
+113	반환하다	to return	退货	返品する	返還하다
+113	교환하다	to exchange	交换	交換する	交換하다
+114	버스 정류장 (정거장)	bus stop	公交车站	バス停(停留所)	버스 停留場 (停車場)
+114	노선 번호	(bus) line number	路线号码	路線番号	路線 番號
+114	버스	bus	巴士	バス	
+114	승객	passenger	乘客	乗客	乘客
+114	교통 카드	transportation card	交通卡	プリペイドカード	交通 카드
+114	운전기사 (운전사)	driver	驾驶员	運転手	運轉技士 (運轉士)
+114	카드 단말기	card reader	终端机	カード端末機	카드 端末機
+114	요금함	fare box	收费箱	料金箱	料金函
+114	벨	bell	车门铃	ベル	
+115	손잡이	safety grip, handle	安全柄	つり革	
+115	자리 (좌석)	seat	座位	席、座席	(座席)
+115	택시 승차장	taxi stand	出租车站	タクシー乗り場	택시 乘車場
+115	택시	taxi	出租车(的士)	タクシー	
+115	요금 미터기	fare meter	标价器	料金メーター	料金 미터器
+115	경로석	seat reserved for elderly	敬老席	優先席	敬老席
+115	승차문	front door (for entering bus)	上车门	乗車扉	乘車門
+115	하차문	rear door (for exiting bus)	下车门	下車扉	下車門
+115	차	automobile, car	汽车	車	車
+115	대중교통	public transportation	公共交通	公共交通機関	大衆交通
+115	고속버스	long distance bus	长途汽车	高速バス	高速버스
+115	시내버스	city route bus	市内公交车	市内バス	市內버스
+115	관광버스	tour bus	旅游班车	観光バス	觀光버스
+115	요금	fare	车费	料金	料金
+115	종점	last stop	终点站	終点	終點
+115	노선	line, route	路线	路線	路線
+115	터미널	terminal	总站	ターミナル	
+115	교통법규 위반	traffic violation	违反交通法	交通違反	交通法規 違反
+115	벌칙금	fine	罚款	罰金	罰則金
+115	합승	sharing a taxi	合乘	相乗り	合乘
+115	개인택시	driver-owned taxi	个人出租车	個人タクシー	個人택시
+115	버스를 타다 / 내리다	to take / get off a bus	坐 / 下公交车	バスに乗る / 降りる	
+115	자리를 양보하다	to give up one's seat	让座	席を譲る	자리를 讓步하다
+116	지하철	subway	地铁	地下鉄	地下鐵
+116	철로 (선로)	tracks	铁路	鉄路/線路	鐵路 (線路)
+116	안전선	safety line	安全线	安全線	安全線
+116	플랫폼	platform	站台	プラットホーム	
+116	역무원	station official	服务员	駅員	驛務員
+116	개찰구	ticket gate	检票口	改札口	改札口
+116	매표소	ticket office	售票处	きっぷ売り場	賣票所
+116	승차권 자동 발매기	automated ticket machine	自动售票机	乗車券自動発売機	乘車券 自動 發賣機
+116	승차권	passenger ticket	地铁票	乗車券	乘車券
+117	정기권	commuter pass	定期票	定期券	定期券
+117	환승역	transfer station	换乘站	乗り換え駅	換乘驛
+117	지하철 노선도	subway map	地铁路线图	地下鉄路線図	地下鐵 路線圖
+117	분실물 센터	lost and found center	失物招领处	遺失物センター	紛失物 센터
+117	지하도	underground passageway	地下通道	地下道	地下道
+117	전철	subway, electric train	地铁	電車	電鐵
+117	출발역	departure station	出发站	始発駅	出發驛
+117	종착역	terminus	终点站	終着駅	終着驛
+117	지하철 출구	subway exit	地铁出口	地下鉄の出口	地下鐵 出口
+117	노약자 보호석	seat for elderly and disabled	老弱保护席	優先席	老弱者 保護席
+117	줄을 서다	to stand in line	排队	列に並ぶ	
+117	갈아타다	to transfer	换乘	乗り換える	
+118	교차로	intersection	交叉路	交差点	交叉路
+118	차도	roadway	行车道	車道	車道
+118	감시 카메라	traffic camera	监视摄像头	監視カメラ	監視 카메라
+118	정지선	stop line	停止线	停止線	停止線
+118	안전지대	safety zone	安全地带	安全地帯	安全地帶
+118	가로등	streetlight	路灯	街灯	街路燈
+118	육교	land bridge, overpass	天桥	陸橋	陸橋
+119	보도 (인도)	sidewalk	人行道	歩道	步道 (人道)
+119	가로수	street trees	林荫树	街路樹	街路樹
+119	자전거	bicycle	自行车	自転車	自轉車
+119	오토바이	motorcycle	摩托车	オートバイ	
+119	횡단보도	crosswalk	人行横道	横断歩道	橫斷步道
+119	승용차	passenger car	轿车	乗用車	乘用車
+119	화물차	freight truck	货车	貨物車	貨物車
+119	신호등	traffic light	信号灯	信号	信號燈
+119	승합차	passenger van	面包车	ワゴン車	乘合車
+119	모퉁이	corner	拐角	曲がり角	
+119	소형차	compact vehicle	小型车	小型車	小型車
+119	교통경찰관	traffic police	交通警察	交通警察官	交通警察官
+119	차선	lane	车道	車線	車線
+119	국도	national highway	国道	国道	國道
+119	고속도로	expressway	高速公路	高速道路	高速道路
+119	긴급 전화	emergency telephone	应急电话	緊急電話	緊急 電話
+119	통행료	road use fee, toll	通行费	通行料	通行料
+119	표지판	road sign	标志牌	標識板	標識板
+119	주유소	gas station	加油站	ガソリンスタンド	注油所
+119	세차장	car wash	洗车场	洗車場	洗車場
+119	자동차 정비소	auto repair shop	汽车维修店	自動車整備士	自動車 整備所
+119	소화전	fire hydrant	消防栓	消火栓	消火栓
+120	교통 표지판	traffic signs	交通标志	交通標識板	交通 標識板
+120	비보호 좌회전	left turn without signal	非保护左转	非保護左折	非保護 左回轉
+120	우회전 금지	no right turn	禁止右转	右折禁止	右回轉 禁止
+120	위험	danger	注意危险	危険	危險
+120	유턴 금지	no U-turn	禁止掉头	Uターン禁止	유턴 禁止
+120	일방통행	one way	单行路	一方通行	一方通行
+120	직진 금지	no straight ahead	禁止直行	直進禁止	直進 禁止
+120	터널	tunnel	隧道	トンネル	
+120	최고 속도 제한	maximum speed limit	最高限速	最高速度	最高 速度 制限
+120	주차 금지	no parking	禁止停车	駐車禁止	駐車 禁止
+120	최저 속도 제한	minimum speed limit	最低限速	最低速度	最低 速度 制限
+121	차 높이 제한	maximum height	限制高度	高さ制限	車 높이 制限
+121	차 중량 제한	weight limit	限制重量	重量制限	車 重量 制限
+121	오르막 경사	steep ascent	上陡坡	上り急勾配あり	오르막 傾斜
+121	일시 정지	stop	停车让行	一時停止	一時 停止
+121	양보	yield	减速让行	先行優先	讓步
+121	도로 공사 중	road construction	道路施工	道路工事中	道路 工事 中
+121	버스 전용	bus lane	公交专用车道	路線バス専用通行帯	버스 專用
+122	자동차 운전	driving	汽车驾驶	自動車運転	自動車 運轉
+122	직진하다	to drive straight	直行	直進する	直進하다
+122	좌회전하다	to turn left	左转弯	左折する	左回轉하다
+122	우회전하다	to turn right	右转弯	右折する	右回轉하다
+122	정지하다	to stop	停止	停止する	停止하다
+122	유턴하다	to make a U-turn	掉头	ユーターンする	
+122	끼어들다	to cut in (traffic)	插进	割り込む	
+123	터널을 통과하다	to pass through a tunnel	通过隧道	トンネルを通過する	터널을 通過하다
+123	다리를 건너다	to cross a bridge	过桥	橋を渡る	
+123	주차하다	to park	停车	駐車する	駐車하다
+123	건널목을 통과하다	to pass a railroad crossing	通过路口	踏み切りを通過する	건널목을 通過하다
+123	돌아가다	to go back	回去	戻る	
+123	후진하다	to go in reverse	倒车	後進する	後進하다
+123	전진하다	to move forward	前进	前進する	前進하다
+123	정차하다	to stop (a vehicle)	停车	停車する	停車하다
+123	앞지르다	to pass (another vehicle)	超车	追い越す	
+123	안전벨트를 매다	to fasten seatbelt	系安全带	シートベルトを締める	安全벨트를 매다
+123	출발하다	to depart	出发	出発する	出發하다
+123	도착하다	to arrive	到达	到着する	到着하다
+123	서행하다	to go slowly	慢行	徐行する	徐行하다
+123	과속하다	to speed	超速	スピード違反をする	過速하다
+123	음주 운전	drunk driving	酒后驾驶	飲酒運転	飮酒 運轉
+123	교통사고	traffic accident	交通事故	交通事故	交通事故
+124	자동차 부품	automobile parts	汽车零部件	自動車部品	自動車 部品
+124	앞 유리	windshield	前挡风玻璃	フロントガラス	앞 琉璃
+124	에어백	airbag	安全气囊	エアバック	
+124	보닛	hood	发动机盖	ボンネット	
+124	타이어	tire	轮胎	タイヤ	
+124	휠캡	hubcap	车毂	ホイールキャップ	
+124	방향 지시등	turn signal	转向灯	方向指示器	方向 指示燈
+124	전조등	headlights	前照灯	ヘッドライト	前照燈
+124	범퍼	bumper	保险杠	バンパー	
+124	제동등	brakelights	制动灯	ブレーキライト	制動燈
+124	미등	taillight	尾灯	テールライト	尾燈
+124	트렁크	trunk	后背箱	トランク	
+124	번호판	license plate	车牌照	ナンバープレート	番號板
+125	핸들	steering wheel	方向盘	ハンドル	
+125	와이퍼	windshield wipers	雨刮器	ワイパー	
+125	속도 계기판	speedometer	速度表	速度計器盤	速度 計器板
+125	연료 계기판	gas gauge	燃料表	燃料計器盤	燃料 計器板
+125	내비게이션	navigation system	汽车导航器	カーナビ	
+125	경적	horn	喇叭	クラクション	警笛
+125	클러치	clutch	离合器	クラッチ	
+125	브레이크	brake	刹车	ブレーキ	
+125	액셀 (액셀러레이터)	accelerator	油门	アクセル	
+125	기어	gear	变速杆	ギア	
+125	사물함	glove compartment	手套箱	私物箱	私物函
+125	사이드미러	sideview mirror	后视镜	サイドミラー	
+125	안전벨트	seat belt	安全带	安全ベルト	安全벨트
+125	열쇠	key	钥匙	キー	
+125	차고	garage	车库	車庫	車庫
+125	배터리를 갈다	to change the battery	换电池	バッテリーを交換する	
+125	세차를 하다	to wash a car	洗车	洗車する	洗車를 하다
+126	공항	airport	机场	空港	空港
+126	활주로	runway	跑道	滑走路	滑走路
+126	비행기	airplane	飞机	飛行機	飛行機
+126	캐리어	luggage carrier	行李车	キャリア	
+126	수하물 찾는 곳	baggage claim area	取行李处	手荷物引渡場	手荷物 찾는 곳
+126	수하물	baggage	行李	手荷物	手荷物
+126	원형 컨베이어	carousel	圆形输送机	円形コンベアー	圓形 컨베이어
+126	조종사	pilot	驾驶员	操縦士	操縱士
+126	승무원	flight attendant	乘务员	乗務員	乘務員
+126	승객	passenger	乘客	乗客	乘客
+126	탑승	boarding	搭乘	搭乗	搭乘
+127	관제탑	control tower	指挥塔	管制塔	管制塔
+127	국제선	international flight	国际航线	国際線	國際線
+127	국내선	domestic flight	国内航线	国内線	國內線
+127	출입국 신고서	exit and departure card	出入境登记表	出入国申告書	出入國 申告書
+127	입국 심사	entrance inspection	入境检查	入国審査	入國 審査
+127	출국 심사	exit inspection	出境检查	出国審査	出國 審査
+127	검역	quarantine	检疫	検疫	檢疫
+127	세관	customs	海关	税関	稅關
+127	기내식	inflight meals	机内便餐	機内食	機內食
+127	체크인 카운터	check-in counter	登记手续窗口	チェックインカウンター	
+127	환전소	money change booth	换钱处	両替所	換錢所
+127	면세점	duty free shop	免税店	免税店	免稅店
+127	이륙하다	to take off	起飞	離陸する	離陸하다
+127	착륙하다	to land	着陆	着陸する	着陸하다
+127	경유하다	to have a stopover	经由	経由する	經由하다
+127	결항하다	to cancel a flight	停航	欠航する	缺航하다
+127	연착하다	to be delayed	晚点	延着する	延着하다
+127	항공권	airplane ticket	机票	航空券	航空券
+128	취미	hobby	爱好	趣味	趣味
+128	놀이	game, play	游戏	遊び	
+128	독서	reading	读书	読書	讀書
+128	음악 감상	listening to music	音乐欣赏	音楽鑑賞	音樂 鑑賞
+128	등산	mountain climbing	登山	登山	登山
+128	노래	singing	唱歌	歌	
+128	사진 찍기	photography	拍照	写真を撮る	寫眞 찍기
+128	인라인스케이트	inline skates	溜旱冰	インラインスケート	
+128	영화 감상	watching movies	电影欣赏	映画鑑賞	映畫 鑑賞
+128	낚시	fishing	钓鱼	釣り	
+128	댄스	dancing	跳舞	ダンス	
+129	컴퓨터게임	computer game	电脑游戏	コンピューターゲーム	
+129	바둑	baduk, go	围棋	囲碁	
+129	장기	janggi, Korean chess	象棋	将棋	將棋
+129	당구	billiards	台球	ビリヤード	撞球
+129	체스	chess	国际象棋	チェス	
+129	카드놀이	card game	玩牌	カード遊び	
+129	꽃꽂이	flower arranging	插花	生け花	
+129	뜨개질	knitting	编织	編み物	
+129	종이접기	origami	折纸	折り紙	
+129	퍼즐 맞추기	doing puzzles	拼图	ジグソーパズル	
+129	우표 수집	stamp collecting	集邮	切手収集	郵票 蒐集
+129	연날리기	kite flying	放风筝	凧揚げ	鳶날리기
+129	숨바꼭질	hide-and-seek	捉迷藏	かくれんぼ	
+130	스포츠	sports	体育	スポーツ	
+130	태권도	Taekwondo	跆拳道	テコンドー	跆拳道
+130	축구	soccer	足球	サッカー	蹴球
+130	농구	basketball	篮球	バスケット	籠球
+130	씨름	ssireum, Korean wrestling	摔跤	シルム(韓国の相撲)	
+130	체조	gymnastics	体操	体操	體操
+130	스키	skiing	滑雪	スキー	
+131	수영	swimming	游泳	水泳	水泳
+131	야구	baseball	棒球	野球	野球
+131	골프	golf	高尔夫球	ゴルフ	
+131	배구	volleyball	排球	バレーボール	排球
+131	테니스	tennis	网球	テニス	
+131	레슬링	wrestling	国际摔跤	レスリング	
+131	권투	boxing	拳击	ボクシング	拳鬪
+131	유도	judo	柔道	柔道	柔道
+131	탁구	table tennis	乒乓球	卓球	卓球
+131	배드민턴	badminton	羽毛球	バドミントン	
+131	스케이트	skating	滑冰	スケート	
+131	볼링	bowling	保龄球	ボーリング	
+131	사격	shooting	射击	射撃	射擊
+131	양궁	(Western-style) archery	射箭	アーチェリー	洋弓
+131	역도	weight lifting	举重	重量挙げ	力道
+131	조깅	jogging	慢跑	ジョギング	
+131	마라톤	marathon	马拉松	マラソン	
+131	대회	a match, competition	大会	大会	大會
+131	올림픽	Olympics	奥运会	オリンピック	
+131	월드컵	World Cup	世界杯	ワールドカップ	
+131	우승	victory, championship	优胜	優勝	優勝
+131	금메달	gold medal	金牌	金メダル	金메달
+131	은메달	silver medal	银牌	銀メダル	銀메달
+131	동메달	bronze medal	铜牌	銅メダル	銅메달
+131	챔피언	champion	世界冠军	チャンピオン	
+131	예선전	preliminary match	预赛	予選	豫選戰
+131	준결승전	semifinal	半决赛	準決勝戦	準決勝戰
+131	결승전	final(s)	决赛	決勝戦	決勝戰
+131	선수	athlete	运动员	選手	選手
+131	감독	director, manager	总教练	監督	監督
+131	코치	coach	教练	コーチ	
+132	음악	music	音乐	音楽	音樂
+132	가야금	gayageum	伽倻琴	カヤグム	伽倻琴
+132	거문고	geomungo	玄鹤琴	コムンゴ(韓国の琴)	
+132	징	jing (gong)	锣	どら	鉦
+132	장구	janggu (hourglass drum)	长鼓	チャング	杖鼓
+132	북	drum	鼓	太鼓	
+132	꽹과리	kkwaenggwari	小锣	鉦(しょう)	
+132	아쟁	ajaeng	雅筝	アジェン	牙箏
+132	대금	daegeum	大笒	テーグム(韓国固有の横笛)	大笒
+133	피아노	piano	钢琴	ピアノ	
+133	오르간	organ	风琴	オルガン	
+133	바이올린	violin	小提琴	バイオリン	
+133	첼로	cello	大提琴	チェロ	
+133	클라리넷	clarinet	单簧管	クラリネット	
+133	색소폰	saxophone	萨克斯管	サクソフォン	
+133	플루트	flute	长笛	フルート	
+133	트럼펫	trumpet	小号	トランペット	
+133	드럼	drum	架子鼓	ドラム	
+133	기타	guitar	吉他	ギター	
+133	실로폰	xylophone	木琴	木琴	
+133	피리	pipe	笛子	笛	
+133	탬버린	tambourine	铃鼓	タンバリン	
+133	타악기	percussion instrument	打击乐器	打楽器	打樂器
+133	현악기	stringed instrument	弦乐器	弦楽器	絃樂器
+133	관악기	wind instrument	管乐器	管楽器	管樂器
+133	지휘자	conductor	指挥	指揮者	指揮者
+133	악보	sheet music	乐谱	楽譜	樂譜
+133	오케스트라	orchestra	管弦乐	オーケストラ	
+133	클래식	classical music	古典音乐	クラシック	
+133	성악	vocal music	声乐	声楽	聲樂
+133	재즈	jazz	爵士乐	ジャズ	
+133	대중가요	popular music	流行歌曲	流行歌	大衆歌謠
+133	트로트 (뽕짝)	trot	快步舞曲	演歌	
+134	미술	art	美术	美術	美術
+134	영화	movie	电影	映画	映畫
+134	공연	performance	演出	公演	公演
+134	캔버스	canvas	帆布	キャンバス	
+134	붓	writing brush	毛笔	筆	
+134	물감	paint	染料	絵の具	
+134	스케치북	sketch book	素描簿	スケッチブック	
+134	파스텔	pastels	色粉笔	パステル	
+134	서예	(East Asian) calligraphy	书法	書道	書藝
+135	조각	sculpture	雕刻	彫刻	彫刻
+135	배우	actor	演员	俳優	俳優
+135	영사기	movie projector	放映机	映写機	映寫機
+135	필름	film	胶卷	フィルム	
+135	포스터	poster	海报	ポスター	
+135	판화	(a) print	版画	版画	版畫
+135	유화	oil painting	油画	油絵	油畫
+135	자막	subtitles	字幕	字幕	字幕
+135	연극	a play	戏剧	演劇	演劇
+135	무대	stage	舞台	舞台	舞臺
+135	오페라	opera	歌剧	オペラ	
+135	발레	ballet	芭蕾舞	バレエ	
+135	무용	dance	舞蹈	舞踊	舞踊
+135	연주회	concert	演奏会	演奏会	演奏會
+135	뮤지컬	musical	歌舞剧	ミュージカル	
+135	주인공	main character	主角	主人公	主人公
+135	감독	director	导演	監督	監督
+135	촬영	filming	摄影	撮影	撮影
+135	연기	acting	演技	演技	演技
+135	스타	a star	明星	スター	
+135	영화제	film festival	电影节	映画祭	映畫祭
+135	시사회	preview showing	首映式	試写会	試寫會
+135	비극	tragedy	悲剧	悲劇	悲劇
+135	희극	comedy	喜剧	喜劇	喜劇
+135	콘서트	concert	演唱会	コンサート	
+135	화가	painter	画家	画家	畫家
+135	미술관	art gallery	美术馆	美術館	美術館
+135	전시회	exhibition	展览会	展示会	展示會
+135	초상화	portrait	肖像画	肖像画	肖像畫
+135	수묵화	ink painting	水墨画	水墨画	水墨畫
+135	수채화	watercolor painting	水彩画	水彩画	水彩畫
+135	사진	photograph	照片	写真	寫眞
+135	표	ticket	票	券(チケット)	票
+135	예술	art	艺术	芸術	藝術
+135	예술가	artist	艺术家	芸術家	藝術家
+136	TV (텔레비전)	television	电视机	テレビ	
+136	CD 플레이어	CD player	CD机	CDプレーヤー	
+136	헤드폰	headphones	头戴式耳机	ヘッドホン	
+136	비디오카메라 (캠코더)	video camera	视频摄像机	ビデオカメラ	
+136	이어폰	earphones	耳机	イヤホン	
+136	리모컨	remote control	遥控器	リモコン	
+136	스피커	speaker	音箱	スピーカー	
+137	일시 정지	pause	暂停	一時停止	一時 停止
+137	정지	stop	停止	停止	停止
+137	음량 (볼륨)	volume	音量	音量(ボリューム)	音量
+137	채널	channel	频道	チャンネル	
+137	라디오	radio	收音机	ラジオ	
+137	마이크	microphone	麦克风(话筒)	マイク	
+137	건전지	battery	电池	乾電池	乾電池
+137	방송국	broadcasting station	广播电台	放送局	放送局
+137	생방송	live broadcast	现场直播	生放送	生放送
+137	중계방송	relay broadcast	转播	中継	中繼放送
+137	녹화방송	recorded broadcast	录播	録画放送	錄畫放送
+137	위성방송	satellite broadcast	卫星电视	衛星放送	衛星放送
+137	뉴스	news	新闻	ニュース	
+137	드라마	drama	电视剧	ドラマ	
+137	다큐멘터리	documentary	纪录片	ドキュメンタリー	
+137	광고	advertisement	广告	CM	廣告
+137	시청자	television viewer	观众	視聴者	視聽者
+137	연예인	celebrity	演艺人	芸能人	演藝人
+137	가수	singer	歌手	歌手	歌手
+137	아나운서	announcer	播音员	アナウンサー	
+137	녹음하다	to record (audio)	录音	録音する	錄音하다
+137	녹화하다	to record (video)	录像	録画する	錄畫하다
+138	여행	travel	旅行	旅行	旅行
+138	텐트	tent	帐篷	テント	
+138	캠프파이어	camp fire	篝火	キャンプファイヤー	
+138	배낭	backpack	背包	リュックサック	背囊
+138	침낭	sleeping bag	睡袋	寝袋	寢囊
+138	지도	map	地图	地図	地圖
+138	나침반	compass	指南针	羅針盤	羅針盤
+138	손전등	flashlight	手电筒	懐中電灯	손電燈
+138	우산	umbrella	雨伞	傘	雨傘
+138	라이터	lighter	打火机	ライター	
+138	사진기	camera	照相机	カメラ	寫眞機
+138	버너	burner	燃烧器	バーナー	
+139	여관	yeogwan, Korean inn	旅馆	旅館	旅館
+139	호텔	hotel	宾馆	ホテル	
+139	콘도	condominium	度假村	コンドミニアム	
+139	펜션	pension	租赁木屋	ペンション	
+139	캠핑	camping	野营	キャンピング	
+139	민박	home stay	农家院	民宿	民泊
+139	여행사	travel agency	旅行社	旅行代理店	旅行社
+139	여권	passport	护照	旅券	旅券
+139	비자	visa	签证	ビザ	
+139	가이드	guide	导游	ガイド	
+139	성수기	high season	旺季	旅行シーズン	盛需期
+139	비수기	low season	淡季	オフシーズン	非需期
+139	국립공원	national park	国立公园	国立公園	國立公園
+139	관광객	tourist	旅客	観光客	觀光客
+139	관광지	tourist region	旅游地	観光地	觀光地
+139	특산물	local specialty	土特产	特産物	特産物
+139	명소	famous spot	名胜古迹	名所	名所
+139	해외여행	overseas travel	国外旅行	海外旅行	海外旅行
+139	국내 여행	domestic travel	国内旅行	国内旅行	國內 旅行
+139	배낭여행	backpack travel	背囊旅行	バックパッキング	背囊旅行
+139	벚꽃 놀이	cherry blossom viewing	赏樱花	花見	
+139	단풍 놀이	autumn leaves viewing	赏红叶	紅葉狩り	丹楓 놀이
+139	사진을 찍다	to take a photograph	拍照	写真を撮る	寫眞을 찍다
+140	나무	tree	树	木	
+140	뿌리	root(s)	树根	根	
+140	줄기	trunk	树干	幹	
+140	가지	branch(es)	树枝	枝	
+140	열매	fruit, nuts, berries	果实	果実	
+140	잎 (잎사귀)	leaf	树叶	葉	
+140	아카시아	acacia	金合欢树	アカシア	
+140	소나무	pine tree	松树	マツ	
+140	느티나무	zelkova tree	榉树	ケヤキ	
+140	대나무	bamboo	竹子	竹	대(竹)나무
+140	야자수	palm tree	椰子树	ヤシの木	椰子樹
+140	은행나무	gingko tree	银杏树	イチョウ	銀杏나무
+140	선인장	cactus	仙人掌	サボテン	仙人掌
+141	꽃	flower	花	花	
+141	꽃잎	petal	花瓣	花びら	
+141	꽃봉오리	bud	花蕾	つぼみ	
+141	튤립	tulip	郁金香	チューリップ	
+141	해바라기	sunflower	向日葵	ヒマワリ	
+141	장미	rose	玫瑰	バラ	薔薇
+141	진달래	azalea	杜鹃花	カラムラサキツツジ	
+141	개나리	forsythia	连翘	レンギョウ	
+141	동백	camellia	山茶花	椿	冬柏
+141	백합	lily	百合	ユリ	百合
+141	코스모스	cosmos	大波斯菊	コスモス	
+141	카네이션	carnation	康乃馨	カーネーション	
+141	나팔꽃	morning glory	牵牛花	アサガオ	喇叭꽃
+141	민들레	dandelion	蒲公英	タンポポ	
+141	무궁화	Rose of Sharon	无穷花	ムクゲ	無窮花
+141	벚꽃	cherry blossom	樱花	桜	
+141	목련	magnolia	木兰	木蓮	木蓮
+141	매화	Japanese apricot blossom	梅花	梅	梅花
+142	가축	livestock	牲畜	家畜	家畜
+142	개	dog	狗	犬	
+142	강아지	puppy	小狗	子犬	
+142	송아지	calf	牛犊	子牛	
+142	소	cow	牛	牛	
+142	병아리	chick	小鸡	ひよこ	
+142	닭	chicken	鸡	鶏	
+142	염소	goat	山羊	ヤギ	
+142	말	horse	马	馬	
+142	망아지	foal	马驹子	子馬	
+142	양	sheep, lamb	羊	羊	羊
+142	돼지	pig	猪	豚	
+142	고양이	cat	猫	猫	
+142	오리	duck	鸭	アヒル	
+142	거위	goose	鹅	ガチョウ	
+142	토끼	rabbit	兔	ウサギ	
+143	야생 동물	wild animals	野生动物	野生動物	野生 動物
+143	호랑이	tiger	老虎	トラ	
+143	사자	lion	狮子	ライオン	獅子
+143	늑대	wolf	狼	オオカミ	
+143	여우	fox	狐狸	キツネ	
+143	곰	bear	熊	クマ	
+143	코알라	koala	树袋熊	コアラ	
+143	판다	panda	熊猫	パンダ	
+143	코뿔소	rhinoceros	犀牛	サイ	
+143	하마	hippopotamus	河马	カバ	河馬
+143	코끼리	elephant	大象	ゾウ	
+143	고릴라	gorilla	大猩猩	ゴリラ	
+143	원숭이	monkey	猴子	サル	
+143	사슴	deer	鹿	シカ	
+143	캥거루	kangaroo	袋鼠	カンガルー	
+143	얼룩말	zebra	斑马	シマウマ	
+143	기린	giraffe	长颈鹿	キリン	麒麟
+144	새	bird	鸟雀	鳥	
+144	부리	beak	喙	くちばし	
+144	날개	wings	翅膀	羽	
+144	깃털	feathers	羽毛	羽	
+144	부엉이	owl	猫头鹰	コノハズク	
+144	비둘기	pigeon, dove	鸽子	ハト	
+144	앵무새	parrot	鹦鹉	オウム	鸚鵡새
+144	참새	sparrow	麻雀	スズメ	
+144	백조	swan	天鹅	ハクチョウ	白鳥
+144	딱따구리	woodpecker	啄木鸟	キツツキ	
+144	독수리	eagle	秃鹫	クロハゲワシ	禿수리
+144	공작	peacock	孔雀	クジャク	孔雀
+144	펭귄	penguin	企鹅	ペンギン	
+144	까치	magpie	喜鹊	カササギ	
+144	제비	swallow	燕子	ツバメ	
+144	까마귀	crow	乌鸦	カラス	
+144	기러기	wild goose	雁	ガン	
+144	꿩	pheasant	野鸡	キジ	
+144	타조	ostrich	鸵鸟	ダチョウ	駝鳥
+145	파충류	reptiles	爬虫类	爬虫類	爬蟲類
+145	양서류	amphibia	两栖类	両生類	兩棲類
+145	곤충	insects	昆虫	昆虫	昆蟲
+145	악어	crocodile	鳄鱼	ワニ	鰐魚
+145	코브라	cobra	眼镜蛇	コブラ	
+145	개구리	frog	蛙	カエル	
+145	두꺼비	toad	癞蛤蟆	ヒキガエル	
+145	도마뱀	lizard	蜥蜴	トカゲ	
+145	뱀	snake	蛇	ヘビ	
+145	달팽이	snail	蜗牛	カタツムリ	
+145	나비	butterfly	蝴蝶	チョウ	
+145	모기	mosquito	蚊子	カ	
+145	파리	fly	苍蝇	ハエ	
+145	벌	bee	蜜蜂	ハチ	
+145	지렁이	earthworm	蚯蚓	ミミズ	
+145	잠자리	dragonfly	蜻蜓	トンボ	
+145	거미	spider	蜘蛛	クモ	
+145	개미	ant	蚂蚁	アリ	
+145	메뚜기	grasshopper	蚱蜢	イナゴ	
+145	매미	cicada	蝉	セミ	
+146	우주	cosmos, universe	宇宙	宇宙	宇宙
+146	지구	Earth	地球	地球	地球
+146	태양	Sun	太阳	太陽	太陽
+146	수성	Mercury	水星	水星	水星
+146	금성	Venus	金星	金星	金星
+146	화성	Mars	火星	火星	火星
+146	목성	Jupiter	木星	木星	木星
+146	토성	Saturn	土星	土星	土星
+146	천왕성	Uranus	天王星	天王星	天王星
+146	해왕성	Neptune	海王星	海王星	海王星
+146	명왕성	Pluto	冥王星	冥王星	冥王星
+146	태양계	solar system	太阳系	太陽系	太陽系
+146	은하계	galactic system	银河系	銀河系	銀河系
+146	혜성	comet	彗星	彗星	彗星
+146	달	moon	月亮	月	
+146	보름달	full moon	满月	満月	
+146	초승달	new moon	新月	三日月	初생달
+146	반달	half moon	半月	半月	半달
+147	자연	nature	自然	自然	自然
+147	바다	sea	海洋	海	
+147	육지 (땅)	land	陆地	陸地(土地)	陸地
+147	동굴	cave	洞	洞窟	洞窟
+147	호수	lake	湖	湖	湖水
+147	강	river	江	川	江
+147	산	mountain	山	山	山
+147	하늘	sky	天空	空	
+147	계곡	gorge, valley	峡谷	渓谷	溪谷
+147	화산	volcano	火山	火山	火山
+147	지진	earthquake	地震	地震	地震
+147	해일	tidal wave	海啸	津波	海溢
+147	대륙	continent	大陆	大陸	大陸
+148	세계	world	世界	世界	世界
+148	중국	China	中国	中国	中國
+148	대만	Taiwan	台湾	台湾	臺灣
+148	일본	Japan	日本	日本	日本
+148	몽골	Mongolia	蒙古	モンゴル	
+148	베트남	Vietnam	越南	ベトナム	
+148	인도	India	印度	インド	印度
+148	태국 (타이)	Thailand	泰国	タイ	泰國
+148	필리핀	the Philippines	菲律宾	フィリピン	
+148	인도네시아	Indonesia	印度尼西亚	インドネシア	
+148	이스라엘	Israel	以色列	イスラエル	
+148	터키	Turkey	土耳其	トルコ	
+148	독일	Germany	德国	ドイツ	獨逸
+148	러시아	Russia	俄罗斯	ロシア	
+148	영국	Britain	英国	イギリス	英國
+148	이탈리아	Italy	意大利	イタリア	
+148	네덜란드	the Netherlands	荷兰	オランダ	
+149	프랑스	France	法国	フランス	
+149	스페인	Spain	西班牙	スペイン	
+149	미국	United States	美国	アメリカ	美國
+149	캐나다	Canada	加拿大	カナダ	
+149	호주 (오스트레일리아)	Australia	澳大利亚	オーストラリア	濠洲
+149	멕시코	Mexico	墨西哥	メキシコ	
+149	이집트	Egypt	埃及	エジプト	
+149	브라질	Brazil	巴西	ブラジル	
+149	태평양	Pacific Ocean	太平洋	太平洋	太平洋
+149	대서양	Atlantic Ocean	大西洋	大西洋	大西洋
+149	인도양	Indian Ocean	印度洋	インド洋	印度洋
+149	지중해	Mediterranean	地中海	地中海	地中海
+149	북극	North Pole	北极	北極	北極
+149	남극	South Pole	南极	南極	南極
+149	국가 (나라)	state, country	国家	国家、国	國家
+149	인류	humanity	人类	人類	人類
+149	인종	race	人种	人種	人種
+149	국민	citizenry	国民	国民	國民
+149	국적	nationality	国籍	国籍	國籍
+149	외국	foreign country	外国	外国	外國
+149	해외	overseas	海外	海外	海外
+149	국내	domestic	国内	国内	國內
+149	교포	overseas Korean	侨胞	海外同胞	僑胞
+149	이민	immigration	移民	移民	移民
+149	외교	diplomacy	外交	外交	外交
+149	대사관	embassy	大使馆	大使館	大使館
+149	외교관	diplomat	外交官	外交官	外交官
+149	정상회담	summit talks	首脑会谈	首脳会談	頂上會談
+150	행정 구역	administrative districts	行政区域	行政区域	行政 區域
+150	지리	geography	地理	地理	地理
+150	경기도	Gyeonggi Province	京畿道	京畿道	京畿道
+150	강원도	Gangwon Province	江原道	江原道	江原道
+150	충청북도	North Chungcheong Province	忠清北道	忠清北道	忠淸北道
+150	전라남도	South Jeolla Province	全罗南道	全羅南道	全羅南道
+150	경상북도	North Gyeongsang Province	庆尚北道	慶尚北道	慶尙北道
+151	제주도	Jeju Province	济州道	済州道	濟州道
+151	서울특별시	Seoul Metropolis	首尔特别市	ソウル特別市	서울特別市
+151	부산광역시	Busan Metropolitan City	釜山广域市	プサン広域市	釜山廣域市
+151	백두산	Mount Baekdu	白头山	白頭山	白頭山
+151	금강산	Mount Geumgang	金刚山	金剛山	金剛山
+151	설악산	Mount Seorak	雪岳山	雪岳山	雪嶽山
+151	한라산	Mount Halla	汉拿山	漢拏山	漢拏山
+151	수도	capital	首都	首都	首都
+151	수도권	greater capital region	首都圈	首都圏	首都圈
+151	도심	city center	市中心	都心	都心
+151	강남	Gangnam (south of the river)	江南	江南	江南
+151	강북	Gangbuk (north of the river)	江北	江北	江北
+151	근교	suburbs	近郊	近郊	近郊
+151	전국	the whole country	全国	全国	全國
+151	지방	region, provinces	地方	地方	地方
+151	도시	city	城市	都市	都市
+151	대도시	major city	大城市	大都市	大都市
+151	마을	village	村庄	村	
+151	농촌	farm village	农村	農村	農村
+151	어촌	fishing village	渔村	漁村	漁村
+151	시골	countryside	乡下	田舎	
+151	시내	downtown	城内	市内	市內
+151	시외	outskirts	城外	市外	市外
+151	한강	Han River	汉江	漢江	漢江
+152	역사	history	历史	歴史	歷史
+152	문화	culture	文化	文化	文化
+152	고조선	Gojoseon	古朝鲜	古朝鮮	古朝鮮
+152	삼국시대	Three Kingdoms Period	三国时代	三国時代	三國時代
+152	고구려	Goguryeo	高句丽	高句麗	高句麗
+152	백제	Baekje	百济	百済	百濟
+152	신라	Silla	新罗	新羅	新羅
+152	발해	Balhae	渤海	渤海	渤海
+152	통일신라	Unified Silla	统一新罗	統一新羅	統一新羅
+152	고려	Goryeo	高丽	高麗	高麗
+152	조선	Joseon	朝鲜	朝鮮	朝鮮
+152	일제 강점기	Japanese colonial period	日本殖民地	日帝植民地期	日帝 強占期
+152	대한민국	Republic of Korea	大韩民国	大韓民国	大韓民國
+152	3.1 운동	March 1st Movement	3.1运动	3.1運動	三一 運動
+152	6.25 전쟁	Korean War	6.25战争	韓国戦争	六二五 戰爭
+152	혁명	revolution	革命	革命	革命
+152	한일 월드컵	Korea-Japan World Cup	韩日世界杯	日韓ワールドカップ	韓日 월드컵
+154	정치	politics	政治	政治	政治
+154	법률	law	法律	法律	法律
+154	국회	National Assembly	国会	国会	國會
+154	법정	court, courtroom	法庭	法廷	法庭
+154	판사	judge	法官	判事	判事
+154	검사	prosecutor	检察官	検事	檢事
+154	변호사	lawyer	律师	弁護士	辯護士
+154	피고	defendant	被告	被告	被告
+154	원고	plaintiff	原告	原告	原告
+154	증인	witness	证人	証人	證人
+155	경찰관	police officer	警察官	警察官	警察官
+155	경찰서	police station	警察局	警察署	警察署
+155	감옥 (교도소)	prison	监狱	監獄(刑務所)	監獄 (矯導所)
+155	죄수	prisoner	犯人	罪人	罪囚
+155	투표	voting	投票	投票	投票
+155	후보자	candidate	候选人	候補者	候補者
+155	정부	government	政府	政府	政府
+155	대통령	president	总统	大統領	大統領
+155	법원	court	法院	裁判所	法院
+155	국회 의원	member of the National Assembly	国会议员	国会議員	國會 議員
+155	선거	election	选举	選挙	選擧
+155	당선	election victory	当选	当選	當選
+155	총리	prime minister	总理	総理	總理
+155	장관	minister	长官(部长)	長官(大臣)	長官
+155	정치인	politician	政治家	政治家	政治人
+155	민주주의	democracy	民主主义	民主主義	民主主義
+155	정당	political party	政党	政党	政黨
+155	재판	trial	裁判	裁判	裁判
+155	판결	judgment	判决	判決	判決
+155	불법	illegality	违法	違法	不法
+155	범죄	crime	犯罪	犯罪	犯罪
+155	무죄	innocent	无罪	無罪	無罪
+155	유죄	guilty	有罪	有罪	有罪
+155	범인	criminal	犯人	犯人	犯人
+155	피해자	victim	被害者	被害者	被害者
+155	체포	arrest	逮捕	逮捕	逮捕
+155	수사	investigation	搜查	捜査	搜査
+155	처벌	punishment	处罚	処罰	處罰
+155	용의자	suspect	嫌疑犯	容疑者	容疑者
+155	증거	evidence	证据	証拠	證據
+155	살인	murder	杀人	殺人	殺人
+155	사기	fraud	欺诈	詐欺	詐欺
+155	강도	robber, burglar	强盗	強盗	強盜
+155	절도	theft	盗窃	窃盗	竊盜
+156	산업	industry	产业	産業	産業
+156	경제	economy	经济	経済	經濟
+156	농업	agriculture	农业	農業	農業
+156	임업	forestry	林业	林業	林業
+156	어업	fishery	渔业	漁業	漁業
+156	광업	mining	矿业	鉱業	鑛業
+156	제조업	manufacturing	制造行业	製造業	製造業
+156	서비스업	service industry	服务行业	サービス業	서비스業
+156	건설업	construction industry	建设行业	建設業	建設業
+156	전기 통신	telecommunications	电子通讯	電気通信	電氣 通信
+156	주가	stock prices	股价	株価	株價
+156	증권거래소	securities exchange	证券交易所	証券取引所	證券去來所
+156	주식	shares, stocks	股票	株式	株式
+156	부동산	real estate	房地产	不動産	不動産
+156	투기	speculation	投机	投機	投機
+156	경매	auction	拍卖	オークション	競賣
+156	환율	exchange rate	汇率	為替相場	換率
+157	종교	religion	宗教	宗教	宗敎
+157	불교	Buddhism	佛教	仏教	佛敎
+157	부처	Buddha	佛	仏	
+157	절	temple	寺庙	寺	
+157	스님	monk	和尚	お坊さん	
+157	염주	string of beads	佛珠	数珠	念珠
+157	목탁	wooden gong	木铎	木魚	木鐸
+157	기독교	Christianity	基督教	キリスト教	基督敎
+157	예수	Jesus	耶稣	イエス	
+157	교회	church	教堂	教会	敎會
+157	목사	minister, pastor	牧师	牧師	牧師
+157	성경	Bible	圣经	聖書	聖經
+157	십자가	cross	十字架	十字架	十字架
+157	천주교	Catholicism	天主教	カトリック	天主敎
+157	성모마리아	St. Mary	圣母玛丽亚	聖母マリア	聖母마리아
+157	미사	(Christian) mass	弥撒	ミサ	彌撒
+157	교황	pope	教皇	教皇	敎皇
+157	신부	priest	神父	神父	神父
+157	수녀	nun	修女	修道女	修女
+157	유교	Confucianism	儒教	儒教	儒敎
+157	예배	worship service	礼拜	礼拝	禮拜
+157	찬송가	hymn	赞颂歌	賛美歌	讚頌歌
+157	성당	cathedral	教堂	聖堂	聖堂
+158	군사	military	军事	軍事	軍事
+158	무기	weapon	武器	武器	武器
+159	군인	soldier	军人	軍人	軍人
+159	육군	army	陆军	陸軍	陸軍
+159	해군	navy	海军	海軍	海軍
+159	여군	female soldier	女兵	女性軍人	女軍
+159	탱크	tank	坦克	タンク	
+159	전투기	jet fighter	战斗机	戦闘機	戰鬪機
+159	미사일	missile	导弹	ミサイル	
+159	잠수함	submarine	潜水艇	潜水艦	潛水艦
+159	총	gun	枪	銃	銃
+159	헬기	helicopter	直升机	ヘリコプター	헬機
+159	수류탄	grenade	手榴弹	手榴弾	手榴彈
+159	대포	cannon	大炮	大砲	大砲
+159	공군	air force	空军	空軍	空軍
+159	군대	troops, military	军队	軍隊	軍隊
+159	적군	the enemy	敌军	敵軍	敵軍
+159	장군	general	将军	将軍	將軍
+159	전쟁	war	战争	戦争	戰爭
+159	전투	combat, battle	战斗	戦闘	戰鬪
+159	공격	attack	攻击	攻撃	攻擊
+159	훈련	training	训练	訓練	訓鍊
