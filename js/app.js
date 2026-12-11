@@ -228,7 +228,7 @@
   function toast(msg) {
     let t = $('#toast');
     if (!t) { t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t);
-      Object.assign(t.style, { position: 'fixed', bottom: '24px', left: '50%', transform: 'translateX(-50%)', background: '#23262b', color: '#fff', padding: '10px 18px', borderRadius: '10px', zIndex: 99, transition: 'opacity .3s' }); }
+      Object.assign(t.style, { position: 'fixed', bottom: '24px', left: '50%', transform: 'translateX(-50%)', background: '#2b2620', color: '#fff', padding: '10px 18px', borderRadius: '10px', zIndex: 99, transition: 'opacity .3s' }); }
     t.textContent = msg; t.style.opacity = 1;
     clearTimeout(t._h); t._h = setTimeout(() => { t.style.opacity = 0; }, 1800);
   }
