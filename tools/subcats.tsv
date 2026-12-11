@@ -1,0 +1,95 @@
+10	1	日历	달력	Calendar Terms
+12	1	天气	날씨	Weather
+13	1	描述状态、性质	상태·성질 묘사	Descriptions of Status, Character
+14	1	颜色	색깔	Colors
+15	1	位置及方向	위치 및 방향	Location and Direction
+16	1	数字	숫자	Numbers
+18	1	数量单位	물건을 세는 단위	Units for Counting Objects
+20	1	时间	시간	Time
+22	1	货币	화폐	Currency
+24	2	脸	얼굴	Face
+26	2	身体与器官	신체와 기관	Body and Organs
+28	2	年龄	나이	Age
+30	2	家庭	가족	Family
+32	2	人的一生	사람의 일생	Events in a Lifetime
+34	2	表达感觉 1	느낌 표현 1	Feelings 1
+36	2	表达感觉 2	느낌 표현 2	Feelings 2
+38	3	服装 1	의류 1	Clothing 1
+40	3	服装 2	의류 2	Clothing 2
+42	3	内衣	속옷	Underwear
+43	3	鞋	신발	Footwear
+44	3	帽、箱包	모자, 가방	Hats, Bags
+45	3	首饰	액세서리	Accessories
+46	3	化妆品	화장품	Cosmetics
+47	3	有关服装、首饰的动词	의복·액세서리 관련 동사구	Phrases about Clothing
+48	3	洗涤	세탁	Laundry
+50	4	蔬菜	야채	Vegetables
+51	4	水果	과일	Fruits
+52	4	鲜鱼及海产物	생선 및 해산물	Fish and Marine Products
+53	4	肉类	육류	Meats
+54	4	饮料	음료	Beverages
+55	4	传统茶与酒	전통차와 술	Traditional Teas and Alcoholic Drinks
+56	4	韩餐	한식	Korean Food
+57	4	小吃	분식	Snack Food
+58	4	中餐	중식	Chinese Food
+59	4	日餐	일식	Japanese Food
+60	4	西餐	양식	Western Food
+61	4	饼干类	과자류	Confectionaries
+62	4	食品	식료품	Foodstuff
+64	4	快餐	패스트푸드	Fast Food
+66	4	做泡菜	김치 담그기	Making Kimchi
+67	4	摆桌	상차림	Table Items
+68	4	餐厅	식당	Restaurant
+70	5	居住形态	주거 형태	Forms of Domicile
+72	5	厨房	주방	Kitchen
+74	5	大厅	거실	Living Room
+75	5	卧室	침실	Bedroom
+76	5	浴室	욕실	Bathroom
+78	5	清扫工具	청소 용구	Cleaning Devices
+80	5	工具	공구	Tools
+82	6	教室	교실	Classroom
+84	6	学校设施	학교 시설	School Facilities
+86	6	图书馆	도서관	Library
+88	6	考试	시험	Test
+89	6	韩国的学制	한국의 학제	Korean School System
+90	7	办公室 1	사무실 1	Office 1
+92	7	办公室 2	사무실 2	Office 2
+93	7	电话	전화	Telephone
+94	7	电脑	컴퓨터	Computer
+96	7	电子邮件	E-mail	E-mail
+98	7	工厂	공장	Factory
+100	8	医院	병원	Hospital
+102	8	症状及疾病	증상 및 질병	Symptoms & Diseases
+104	8	药店及急救措施	약국 및 응급 처치	Pharmacy and Emergency Care
+106	8	银行	은행	Bank
+108	8	邮局	우체국	Post Office
+110	8	美容店/理发店	미용실 / 이발소	Beauty Salon / Barbershop
+112	8	百货商店/购物中心	백화점 / 쇼핑센터	Department Store / Shopping Center
+114	9	公交车与出租车	버스와 택시	Bus and Taxi
+116	9	地铁	지하철	Subway
+118	9	交叉路	교차로	Intersections
+120	9	交通标志	교통 표지판	Traffic Signs
+122	9	汽车驾驶	자동차 운전	Driving Automobiles
+124	9	汽车零部件	자동차 부품	Automobile Parts
+126	9	机场	공항	Airport
+128	10	兴趣与游戏	취미와 놀이	Hobbies and Games
+130	10	体育	스포츠	Sports
+132	10	音乐	음악	Music
+134	10	美术、电影与演出	미술, 영화와 공연	Art, Movies, Performances
+136	10	电视与音响	TV와 오디오	Television and Audio
+138	10	旅行	여행	Travel
+140	11	树	나무	Trees
+141	11	花	꽃	Flowers
+142	11	牲畜	가축	Livestock
+143	11	野生动物	야생 동물	Wild Animals
+144	11	鸟	새	Birds
+145	11	爬虫类、两栖类、昆虫	파충류, 양서류, 곤충	Reptiles, Amphibia and Insects
+146	12	宇宙	우주	Cosmos
+147	12	自然	자연	Nature
+148	12	世界	세계	World
+150	13	行政区域与地理	행정 구역과 지리	Administrative Districts and Geography
+152	13	历史与文化	역사와 문화	History and Culture
+154	13	政治与法律	정치와 법률	Politics and Law
+156	13	产业与经济	산업과 경제	Industry and Economy
+157	13	宗教	종교	Religion
+158	13	军事与武器	군사와 무기	Military and Weaponry

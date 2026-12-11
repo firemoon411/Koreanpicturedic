@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日双语图解单词本</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🇰🇷🇯🇵 韩日双语单词本</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="learn">📖 学习</button>
+    <button class="tab" data-view="practice">🧠 练习 <span id="dueBadge" class="badge" hidden></span></button>
+    <button class="tab" data-view="stats">📊 进度</button>
+    <button class="tab" data-view="about">ℹ️ 说明</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ========== 学习 ========== -->
+  <section id="view-learn" class="view active">
+    <aside class="sidebar" id="sidebar">
+      <input id="search" type="search" placeholder="搜索：中文 / 한국어 / 日本語 / English">
+      <label class="chk"><input type="checkbox" id="onlyCognate"> 只看「韩日同源」汉字词</label>
+      <div id="catList" class="cat-list"></div>
+    </aside>
+    <div class="learn-main">
+      <div class="learn-head">
+        <button class="icon-btn" id="toggleSidebar" title="目录">☰</button>
+        <div id="sectionTitle" class="section-title"></div>
+        <div class="mode-switch">
+          <button class="seg active" data-mode="card">卡片</button>
+          <button class="seg" data-mode="list">列表</button>
+        </div>
+      </div>
+
+      <div id="cardMode">
+        <div class="card" id="card"></div>
+        <div class="card-nav">
+          <button id="prevBtn" class="btn">← 上一个</button>
+          <span id="cardPos" class="muted"></span>
+          <button id="nextBtn" class="btn">下一个 →</button>
+        </div>
+        <div class="card-actions">
+          <button id="addOne" class="btn primary">＋ 加入复习</button>
+          <button id="addSection" class="btn">本节全部加入复习</button>
+        </div>
+        <p class="hint">快捷键：← → 切换，空格 朗读韩语，J 朗读日语，A 加入复习</p>
+      </div>
+
+      <div id="listMode" hidden>
+        <div class="list-actions"><button id="addSection2" class="btn">本节全部加入复习</button></div>
+        <table class="word-table" id="wordTable"></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 练习 ========== -->
+  <section id="view-practice" class="view">
+    <div class="practice-setup" id="practiceSetup">
+      <h2>选择练习方式</h2>
+      <div class="setup-grid">
+        <div class="setup-box">
+          <h3>① 范围</h3>
+          <label><input type="radio" name="scope" value="due" checked> 今日待复习 <b id="dueCount">0</b> 个（间隔重复）</label>
+          <label><input type="radio" name="scope" value="new"> 学新词：从当前章节抽 <input id="newN" type="number" min="5" max="50" value="10" class="num"> 个未学过的</label>
+          <label><input type="radio" name="scope" value="all"> 已学单词中随机 <input id="allN" type="number" min="5" max="100" value="20" class="num"> 个</label>
+          <label><input type="radio" name="scope" value="section"> 当前学习章节（<span id="curSecName"></span>）</label>
+        </div>
+        <div class="setup-box">
+          <h3>② 题型</h3>
+          <label><input type="radio" name="qtype" value="flash" checked> 闪卡自评（看到提示→回忆→翻面→打分）</label>
+          <label><input type="radio" name="qtype" value="choice"> 四选一</label>
+          <label><input type="radio" name="qtype" value="listen"> 听音选词（朗读后选意思）</label>
+          <label><input type="radio" name="qtype" value="type"> 拼写（输入韩文）</label>
+          <label><input type="radio" name="qtype" value="mix"> 混合（随机切换题型）</label>
+        </div>
+        <div class="setup-box">
+          <h3>③ 方向</h3>
+          <label><input type="radio" name="dir" value="zh-ko" checked> 中文 → 韩语</label>
+          <label><input type="radio" name="dir" value="ko-zh"> 韩语 → 中文</label>
+          <label><input type="radio" name="dir" value="zh-ja"> 中文 → 日语</label>
+          <label><input type="radio" name="dir" value="ja-zh"> 日语 → 中文</label>
+          <label><input type="radio" name="dir" value="ko-ja"> 韩语 ↔ 日语（互相对照）</label>
+          <label><input type="radio" name="dir" value="rand"> 随机方向</label>
+        </div>
+      </div>
+      <button id="startPractice" class="btn primary big">开始练习</button>
+      <p class="muted" id="setupMsg"></p>
+    </div>
+
+    <div class="quiz" id="quiz" hidden>
+      <div class="quiz-top">
+        <button class="btn" id="quitQuiz">← 结束</button>
+        <div class="progress"><div class="bar" id="quizBar"></div></div>
+        <span id="quizPos" class="muted"></span>
+      </div>
+      <div class="quiz-card" id="quizCard"></div>
+    </div>
+
+    <div class="quiz-result" id="quizResult" hidden></div>
+  </section>
+
+  <!-- ========== 进度 ========== -->
+  <section id="view-stats" class="view">
+    <h2>学习进度</h2>
+    <div class="stat-grid" id="statGrid"></div>
+    <h3>各章节掌握情况</h3>
+    <div id="catProgress"></div>
+    <h3>数据管理</h3>
+    <p class="muted">进度只保存在本浏览器（localStorage）。换设备前可以导出备份。</p>
+    <div class="row">
+      <button class="btn" id="exportBtn">导出进度</button>
+      <label class="btn">导入进度<input type="file" id="importFile" accept=".json" hidden></label>
+      <button class="btn danger" id="resetBtn">清空进度</button>
+    </div>
+  </section>
+
+  <!-- ========== 说明 ========== -->
+  <section id="view-about" class="view about">
+    <h2>使用说明</h2>
+    <p>单词来自《Korean Picture Dictionary（韩-英-中-日）》全书 13 个主题、约 2000 个词条，按书中章节组织。每张卡片同时给出 <b>韩语</b>（含罗马音）、<b>日语</b>（含假名读音与罗马音）、<b>中文</b>、<b>English</b>，并附上词源说明。</p>
+    <h3>标签含义</h3>
+    <ul>
+      <li><span class="tag t-hj">汉字词</span> 韩语中来自汉字的词，会给出对应汉字（韩国使用繁体字形）和逐字读音。</li>
+      <li><span class="tag t-kj">韩日同源</span> 韩语和日语用的是同一组汉字，读音常常相近（如 도서관 / としょかん 图书馆）。<b>最适合一起记！</b></li>
+      <li><span class="tag t-kz">中韩同源</span> 中文也是同样的汉字，看中文就能猜出意思。</li>
+      <li><span class="tag t-gr">外来语</span> 韩日两边都是从英语等外语音译来的，用英语发音联想。</li>
+      <li><span class="tag t-na">固有词</span> 韩语本土词汇，没有汉字来源，需要单独记忆。</li>
+      <li><span class="tag t-mx">混合词</span> 汉字 + 固有词拼起来的词。</li>
+    </ul>
+    <h3>韩日汉字读音小规律</h3>
+    <p>韩语汉字音和日语音读（音読み）都源自古代汉语，所以有一些对应规律，记住后能"一个换另一个"：</p>
+    <table class="rule-table">
+      <tr><th>规律</th><th>例子</th></tr>
+      <tr><td>韩语收音 ㄱ(-k) ↔ 日语 く/き(-ku/-ki)</td><td>학 學 hak ↔ がく gaku；국 國 guk ↔ こく koku</td></tr>
+      <tr><td>韩语收音 ㄹ(-l) ↔ 日语 つ/ち(-tsu/-chi)</td><td>일 日 il ↔ にち nichi；발 發 bal ↔ はつ hatsu</td></tr>
+      <tr><td>韩语收音 ㅂ(-p) ↔ 日语 う(-u，古代为-pu)</td><td>입 入 ip ↔ にゅう nyuu；합 合 hap ↔ ごう gou</td></tr>
+      <tr><td>韩语收音 ㅇ(-ng) ↔ 日语 う/い(-u/-i)</td><td>생 生 saeng ↔ せい sei；동 東 dong ↔ とう tou</td></tr>
+      <tr><td>韩语收音 ㄴ/ㅁ(-n/-m) ↔ 日语 ん(-n)</td><td>산 山 san ↔ さん san；삼 三 sam ↔ さん san</td></tr>
+    </table>
+    <h3>关于图片</h3>
+    <p>原书插图有版权，这个网站是公开仓库，所以没有搬运书里的扫描插图，而是使用 emoji 图标来辅助记忆（部分词用所在主题的图标代替）。如需对照原图，可以按卡片上标注的「原书第 N 页」翻看你自己的书。</p>
+    <h3>注意</h3>
+    <ul>
+      <li>日语假名与罗马音由程序（pykakasi）自动生成，少数词的读音可能有误；韩语罗马音按「国语罗马字」规则自动生成，仅作发音参考，以朗读和韩文为准。</li>
+      <li>朗读使用浏览器自带的语音合成（Web Speech API）。若没有声音，请在系统中安装韩语 / 日语语音包，或换用 Chrome / Edge / Safari。</li>
+      <li>练习使用简化版 SM-2 间隔重复算法：答对的词间隔逐渐拉长（1 天 → 3 天 → 1 周 …），答错的词会很快再出现。</li>
+    </ul>
+  </section>
+</main>
+
+<script src="data/words.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
