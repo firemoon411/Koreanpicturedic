@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日对照 · 语法与句子</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Noto+Serif+KR:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/grammar.css">
+</head>
+<body class="gram">
+<header class="topbar">
+  <div class="brand">🇰🇷🇯🇵 韩日对照 · 语法与句子</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab" data-view="route">🗺️ 学习路线</button>
+    <button class="tab" data-view="lesson">📘 课程</button>
+    <button class="tab" data-view="compare">⚖️ 韩日对比</button>
+    <button class="tab" data-view="conj">🔁 活用表</button>
+    <button class="tab" data-view="practice">✍️ 练习题 <span id="wrongBadge" class="badge" hidden></span></button>
+    <button class="tab" data-view="stats">📊 进度</button>
+  </nav>
+  <div class="top-right">
+    <a class="btn small" href="index.html" title="回到图解单词本">📒 单词本</a>
+    <button class="btn small" id="settingsBtn" title="显示设置">⚙︎</button>
+  </div>
+  <div id="settings" class="settings" hidden>
+    <label><input type="checkbox" id="optRuby" checked> 日语汉字注音（假名）</label>
+    <label><input type="checkbox" id="optRoma" checked> 日语罗马字</label>
+    <label><input type="checkbox" id="optZh" checked> 例句中文翻译</label>
+    <label><input type="checkbox" id="optPar" checked> 显示另一门语言的对照句</label>
+    <label>朗读语速 <select id="optRate"><option value="0.7">慢</option><option value="0.9" selected>中</option><option value="1.05">正常</option></select></label>
+  </div>
+</header>
+
+<main>
+  <!-- 学习路线 -->
+  <section id="view-route" class="view">
+    <div class="intro">
+      <h2>对照学习路线</h2>
+      <p>每一站同时学一段<b class="ko">韩语</b>（新延世 1–2 级）和一段<b class="ja">日语</b>（大家的日语 初级 1–2），两边的语法功能尽量对齐。建议顺序：先读<b>韩语</b>课（你已经能读韩文）→ 再读<b>日语</b>课里对应的语法 → 看每个语法点下方的「韩日对照」→ 做本站练习。</p>
+    </div>
+    <div id="stageList" class="stage-list"></div>
+  </section>
+
+  <!-- 课程 -->
+  <section id="view-lesson" class="view">
+    <aside class="sidebar" id="lessonSide">
+      <div class="course-switch" id="courseSwitch"></div>
+      <div id="lessonList" class="lesson-list"></div>
+    </aside>
+    <div class="lesson-main" id="lessonMain"></div>
+  </section>
+
+  <!-- 韩日对比 -->
+  <section id="view-compare" class="view">
+    <aside class="sidebar"><div id="lectureList" class="lesson-list"></div></aside>
+    <article class="lecture" id="lecture"></article>
+  </section>
+
+  <!-- 活用表 -->
+  <section id="view-conj" class="view">
+    <div class="conj-head">
+      <div class="mode-switch"><button class="seg active" data-cl="ko">韩语</button><button class="seg" data-cl="ja">日语</button></div>
+      <select id="conjVerb"></select>
+      <span class="muted" id="conjInfo"></span>
+    </div>
+    <div id="conjTable"></div>
+    <div id="conjNote" class="note-box"></div>
+  </section>
+
+  <!-- 练习题 -->
+  <section id="view-practice" class="view">
+    <div class="practice-setup" id="pSetup">
+      <h2>练习题 <small class="muted">（与单词本的背单词练习分开记录）</small></h2>
+      <div class="setup-grid">
+        <div class="setup-box">
+          <h3>① 范围</h3>
+          <label><input type="radio" name="pscope" value="lesson" checked> 当前课：<b id="pCurLesson"></b></label>
+          <label><input type="radio" name="pscope" value="stage"> 学习路线第 <select id="pStage"></select> 站</label>
+          <label><input type="radio" name="pscope" value="learned"> 所有「已学完」的课</label>
+          <label><input type="radio" name="pscope" value="course"> 整个课程：<select id="pCourse"></select></label>
+          <label><input type="radio" name="pscope" value="wrong"> 错题本（<b id="pWrongN">0</b> 题）</label>
+        </div>
+        <div class="setup-box">
+          <h3>② 题型</h3>
+          <label><input type="checkbox" name="pkind" value="cloze" checked> 语法填空（选出正确的语法形式）</label>
+          <label><input type="checkbox" name="pkind" value="order" checked> 句子排序（练 SOV 语序）</label>
+          <label><input type="checkbox" name="pkind" value="trans" checked> 看中文选句子</label>
+          <label><input type="checkbox" name="pkind" value="listen" checked> 听力理解（听句子选意思）</label>
+          <label><input type="checkbox" name="pkind" value="pair" checked> 韩日互译（韩语句 ⇄ 日语句）</label>
+          <label><input type="checkbox" name="pkind" value="meaning"> 语法意思（看句型选意思）</label>
+          <label><input type="checkbox" name="pkind" value="conj"> 活用变形（动词/形容词变形）</label>
+        </div>
+        <div class="setup-box">
+          <h3>③ 语言与题量</h3>
+          <label><input type="radio" name="plang" value="both" checked> 韩语 + 日语</label>
+          <label><input type="radio" name="plang" value="ko"> 只练韩语</label>
+          <label><input type="radio" name="plang" value="ja"> 只练日语</label>
+          <label>题数 <input id="pN" class="num" type="number" min="5" max="60" value="15"></label>
+        </div>
+      </div>
+      <button class="btn primary big" id="pStart">开始练习</button>
+      <p class="muted" id="pMsg"></p>
+    </div>
+    <div class="quiz" id="pQuiz" hidden>
+      <div class="quiz-top">
+        <button class="btn" id="pQuit">← 结束</button>
+        <div class="progress"><div class="bar" id="pBar"></div></div>
+        <span class="muted" id="pPos"></span>
+      </div>
+      <div class="quiz-card gq" id="pCard"></div>
+    </div>
+    <div class="quiz-result" id="pResult" hidden></div>
+  </section>
+
+  <!-- 进度 -->
+  <section id="view-stats" class="view">
+    <h2>学习进度（语法与句子）</h2>
+    <div class="stat-grid" id="gStatGrid"></div>
+    <h3>各课程</h3>
+    <div id="gCourseProg"></div>
+    <h3>数据管理</h3>
+    <p class="muted">进度只保存在本浏览器（localStorage），与单词本的进度分开。换设备前可以导出备份。</p>
+    <div class="row">
+      <button class="btn" id="gExport">导出进度</button>
+      <label class="btn">导入进度<input type="file" id="gImport" accept=".json" hidden></label>
+      <button class="btn danger" id="gReset">清空进度</button>
+    </div>
+    <h3>说明</h3>
+    <div class="about small-about">
+      <ul>
+        <li>语法项目按《新延世韩国语 词汇与语法》1-1～2-2 和《大家的日语》初级 1～2 的课次整理；<b>讲解、例句、练习题均为本站重新编写</b>，并非教材原文，请配合自己的教材使用。</li>
+        <li>朗读使用浏览器自带的语音合成（Web Speech API）。没有声音时，请在系统里安装韩语 / 日语语音，或换用 Chrome / Edge / Safari。</li>
+        <li>日语罗马字由程序根据假名自动生成，仅作发音参考。</li>
+        <li>以后接入韩语 3 级以上、日语中级教材时，课程会出现在「课程」栏的切换按钮里。</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="data/grammar/ja-1.js"></script>
+<script src="data/grammar/ja-2.js"></script>
+<script src="data/grammar/ko-1.js"></script>
+<script src="data/grammar/ko-2.js"></script>
+<script src="data/grammar/compare.js"></script>
+<script src="js/grammar-engine.js"></script>
+<script src="js/grammar-app.js"></script>
+</body>
+</html>
