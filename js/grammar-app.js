@@ -75,7 +75,7 @@
     return `<span class="ko">${E.rubyHtml(text, opt)}</span>`;
   }
   const romaHtml = (text, lang) => lang === 'ja' ? `<div class="s-roma">${esc(E.romaji(text))}</div>` : '';
-  const lessonLabel = id => { const l = L_BY.get(id); return l.lang === 'ko' ? `韩 ${l.book}·${l.n}` : `日 第${l.n}课`; };
+  const lessonLabel = id => { const l = L_BY.get(id); return l.lang === 'ko' ? `韩 ${l.book}·${l.n}` : /^中级/.test(l.book) ? `日 中级第${l.n}课` : `日 第${l.n}课`; };
   const lessonTitle = id => { const l = L_BY.get(id); return l.lang === 'ko' ? `${l.title}（${l.zh}）` : l.title; };
 
   function applyOpts() {
@@ -231,7 +231,7 @@
 
   /* ---------------- 韩日对比 ---------------- */
   function renderCompare() {
-    const items = [...G.lectures.map(x => [x.id, x.title]), ['pairs', '⑨ 语法对照总表']];
+    const items = [...G.lectures.map(x => [x.id, x.title]), ['pairs', '📋 语法对照总表']];
     $('#lectureList').innerHTML = items.map(([id, t]) => `<div class="li ${ui.lecture === id ? 'active' : ''}" data-lecture="${id}">${esc(t)}</div>`).join('');
     if (ui.lecture === 'pairs') {
       const tname = { same: '几乎一样', near: '近似', diff: '注意差异' };
@@ -417,7 +417,7 @@
           const langs = lang === 'both' ? [...new Set(ids.map(langOf))] : [lang];
           langs.forEach(cl => {
             const vs = cl === 'ko' ? G.koVerbs : G.jaVerbs; const fs = cl === 'ko' ? E.KO_FORMS : E.JA_FORMS;
-            const maxForm = cl === 'ja' ? Math.max(4, Math.min(fs.length, ids.filter(i => langOf(i) === 'ja').reduce((m, i) => Math.max(m, Math.ceil(L_BY.get(i).n / 5)), 0))) : fs.length;
+            const maxForm = cl === 'ja' ? Math.max(4, Math.min(fs.length, ids.filter(i => langOf(i) === 'ja').reduce((m, i) => Math.max(m, (/^中级/.test(L_BY.get(i).book) ? 10 : Math.ceil(L_BY.get(i).n / 5))), 0))) : fs.length;
             for (let t = 0; t < 12; t++) { const vi = Math.floor(Math.random() * vs.length); const form = fs[Math.floor(Math.random() * maxForm)].id; cands.push(() => makeQ('conj', null, { cl, vi, form })); }
           });
         } else sents.forEach(s => cands.push(() => makeQ(k, s)));
