@@ -1,5 +1,6 @@
 # 韩日双语图解单词本
 
+https://firemoon411.github.io/Koreanpicturedic/
 一个纯前端的背单词网站：同时学习 **韩语** 和 **日语**，以中文为母语、英语辅助。词表按《Korean Picture Dictionary（韩-英-中-日）》的 13 个主题、约 100 个小节整理，共约 2180 个词条。
 
 ## 功能
